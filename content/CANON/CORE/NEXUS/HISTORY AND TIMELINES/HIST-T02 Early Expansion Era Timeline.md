@@ -8,7 +8,7 @@ Classification: Historical Record
 Canon Status: CANON
 
 
----
+
 
 Early Expansion Era Timeline
 

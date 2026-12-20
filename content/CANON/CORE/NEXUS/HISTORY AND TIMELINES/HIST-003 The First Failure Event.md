@@ -5,7 +5,7 @@
 - Era: Early Expansion Period
 - Canon Status: CANON — LOCKED
 
----
+
 
 ## Overview
 

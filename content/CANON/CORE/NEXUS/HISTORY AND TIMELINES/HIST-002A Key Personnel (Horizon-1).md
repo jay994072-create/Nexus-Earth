@@ -6,8 +6,6 @@
 - Tier: Tier 2 (Operational Canon)
 - Status: Active
 
----
-
 ## Command Staff
 
 ### 👤 Matthew Cross
