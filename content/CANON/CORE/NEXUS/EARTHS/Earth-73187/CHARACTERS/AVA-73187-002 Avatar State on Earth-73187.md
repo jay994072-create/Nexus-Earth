@@ -6,7 +6,7 @@ Status: LOCKED
 Revision: 1.0
 
 
----
+
 
 AVA-73187-002
 The Avatar State on Earth-73187

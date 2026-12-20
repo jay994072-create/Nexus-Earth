@@ -1,6 +1,6 @@
 
 
----
+
 
 AVA-73187-004
 Global Role of the Avatar

@@ -1,7 +1,6 @@
 
 
 
----
 
 AVA-73187-003
 Korra and the Spirit World
