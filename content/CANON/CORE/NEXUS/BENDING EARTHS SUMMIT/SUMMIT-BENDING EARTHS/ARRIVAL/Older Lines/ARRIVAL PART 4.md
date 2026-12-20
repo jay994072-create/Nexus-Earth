@@ -6,11 +6,11 @@ He pointed toward the skyline ahead.
 
 "If every fan o' Eternity showed up in one place, ye could probably heat an entire district."
 
----
+
 
 Charli sighed.
 
----
+
 
 "That's not how thermodynamics works."
 

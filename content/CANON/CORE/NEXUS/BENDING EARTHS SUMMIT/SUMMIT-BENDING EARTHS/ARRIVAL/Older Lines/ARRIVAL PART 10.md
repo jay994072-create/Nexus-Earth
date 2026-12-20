@@ -1,10 +1,8 @@
 The diplomatic gate shimmered again.
 
----
 
 Additional figures began emerging from the silver surface.
 
----
 
 The first woman through moved with the confidence of someone accustomed to people watching her.
 

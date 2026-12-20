@@ -1,6 +1,6 @@
 The announcement echoed across the Diplomatic Arrival Complex.
 
----
+
 
 "Arrival Operations commencing."
 

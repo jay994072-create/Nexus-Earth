@@ -2,11 +2,11 @@ The shuttle descended through the morning sky.
 
 As it banked gently toward the Gate District, the full scale of the complex finally revealed itself.
 
----
+
 
 Nobody spoke for a moment.
 
----
+
 
 Even officers who had seen it before paused.
 

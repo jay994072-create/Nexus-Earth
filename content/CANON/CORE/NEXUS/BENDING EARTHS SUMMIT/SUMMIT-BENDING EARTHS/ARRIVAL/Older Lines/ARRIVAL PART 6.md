@@ -2,7 +2,7 @@ The moment the shuttle settled onto the landing pad, the doors opened.
 
 The atmosphere changed immediately.
 
----
+
 
 The joking stopped.
 
