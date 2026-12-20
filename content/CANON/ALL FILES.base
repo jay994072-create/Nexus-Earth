@@ -1,0 +1,26 @@
+summaries:
+  Empty: values.filter(value.isType("null")).length
+  Filled: values.filter(!value.isType("null")).length
+  Unique: values.unique().length
+views:
+  - type: table
+    name: Table
+    sort:
+      - property: file.name
+        direction: ASC
+    summaries: {}
+  - type: table
+    name: View
+    groupBy:
+      property: file.folder
+      direction: ASC
+  - type: table
+    name: Canon
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: View 2
+    groupBy:
+      property: file.folder
+      direction: ASC

@@ -1,0 +1,10 @@
+Permanent Mission
+Council Delegation
+Summit Delegation
+State Visit
+Scientific Delegation
+Trade Delegation
+Military Liaison
+Cultural Exchange
+Educational Exchange
+Special Mission

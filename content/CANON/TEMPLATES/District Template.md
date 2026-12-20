@@ -1,0 +1,12 @@
+---
+district_id:
+district_name:
+alternate_name:
+district_classification:
+parent_location:
+earth:
+planet:
+era:
+founding:
+founding_authority:
+---
