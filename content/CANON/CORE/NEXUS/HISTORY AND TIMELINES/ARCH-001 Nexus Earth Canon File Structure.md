@@ -1,21 +1,16 @@
-
-
-
-
 Nexus Earth Canon Archive
-
 File ID: ARCH-001
 Classification: Master Archive Index
 Subject: Nexus Earth Canon File Structure
 Status: CANON — LOCKED
 
 
----
+
 
 Nexus Earth Canon Archive Index
 
 
----
+
 
 1 — Overview
 

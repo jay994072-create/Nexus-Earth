@@ -1,13 +1,8 @@
-
-
-
-
 AVA-73187-003
 Korra and the Spirit World
 World: Earth-73187
-Classification: Avatar–Spirit Relations
+Classification: Avatar Spirit Relations
 Status: CANON
-
 Korra and the Spirit World
 
 The connection between the Avatar and the Spirit World remains one of the most important responsibilities of the Avatar. Even in a technologically advanced society like Earth-73187, this relationship continues to define the Avatar’s role as the mediator between the physical world and the spiritual realm.

@@ -2,14 +2,11 @@
 # Thalor
 
 **Classification:** Habitable Planet Record
-
 **Parent System:** Aurelios Star System
-
 **Parent Authority:** Compact Science Directorate
-
 **Canon Status:** CANON — LOCKED
 
----
+
 
 # Overview
 

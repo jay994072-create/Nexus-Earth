@@ -1,31 +1,12 @@
-
-
----
-
 Nexus Multiversal Archive
-
-Archive ID
-
-CAE-001
-
-Classification
-
-Habitable Planet Record
-
-Subject
-
-Caelion
-
-Parent Authority
-
-Compact Science Directorate
-
-Canon Status
-
-CANON — LOCKED
+Archive ID: CAE-001
+Classification: Habitable Planet Record
+Subject: Caelion
+Parent Authority: Compact Science Directorate
+Canon Status: CANON — LOCKED
 
 
----
+
 
 Caelion
 
