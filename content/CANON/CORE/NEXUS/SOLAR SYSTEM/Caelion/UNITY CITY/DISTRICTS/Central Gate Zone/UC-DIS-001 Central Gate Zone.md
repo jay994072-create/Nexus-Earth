@@ -1,16 +1,10 @@
-
----
-
 Nexus Earth Canon Archive
-
 Archive ID: UC-DIS-001
 Classification: Infrastructure Record
 Subject: Central Gate Zone
 Parent Location: Unity City
 Status: CANON — LOCKED
 
-
----
 
 Central Gateway Gateway Zone
 

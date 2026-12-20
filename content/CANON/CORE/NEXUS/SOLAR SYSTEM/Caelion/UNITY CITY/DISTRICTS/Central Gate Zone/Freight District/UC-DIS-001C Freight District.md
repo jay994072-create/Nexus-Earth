@@ -1,12 +1,10 @@
 # UC-DIS-001C
 # Freight District
-
 Classification: Industrial Infrastructure
 Location: Unity City Periphery, Nexus Earth
 Operator: Compact Logistics Authority
 Status: Active
 
----
 
 # Overview
 

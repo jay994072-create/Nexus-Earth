@@ -2,14 +2,10 @@
 # Central Transportation Hub
 
 Classification: Transportation Infrastructure
-
 Location: Gateway District, Unity City, Nexus Earth
-
 Operator: Compact Transit Authority
-
 Status: Active
 
----
 
 # Overview
 
