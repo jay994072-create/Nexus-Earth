@@ -1,8 +1,5 @@
 
 
-
----
-
 1. Atlantean Alphabet
 Core Alphabet
 
@@ -13,8 +10,6 @@ Sound	Glyph Name	Meaning Origin
 
 The QH sound is biologically easier for genetically enhanced Atlanteans.
 
-
----
 
 2. Core Vocabulary (100 words)
 
