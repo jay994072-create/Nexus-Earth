@@ -3,7 +3,7 @@ Canon Lock Confirmation
 The following module is now LOCKED AS CANON for the Nexus Earth project.
 
 
----
+
 
 Technology File
 

@@ -4,7 +4,7 @@ The following module is now LOCKED INTO CANON for the civilization of
 Earth-73187.
 
 
----
+
 
 Technology & Society File
 
