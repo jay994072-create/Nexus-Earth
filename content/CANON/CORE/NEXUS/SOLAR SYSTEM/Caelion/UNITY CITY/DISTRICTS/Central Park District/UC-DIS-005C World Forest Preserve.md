@@ -1,13 +1,9 @@
-
 Nexus Earth Canon Archive
-
 Archive ID: UC-LOC-027
 Classification: Landmark Record
 Subject: World Forest Preserve
 Parent Location: Central Park District, Unity City
 Status: CANON — LOCKED
-
----
 
 # World Forest Preserve
 

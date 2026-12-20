@@ -1,13 +1,11 @@
-
 Nexus Earth Canon Archive
-
 Archive ID:  UC-LOC-026
 Classification: Landmark Record
 Subject: Great Conservatory
 Parent Location: Central Park District, Unity City
 Status: CANON — LOCKED
 
----
+
 
 # Great Conservatory
 

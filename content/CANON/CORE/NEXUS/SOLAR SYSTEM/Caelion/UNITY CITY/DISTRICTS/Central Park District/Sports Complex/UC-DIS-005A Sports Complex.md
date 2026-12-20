@@ -1,17 +1,10 @@
-
-
----
-
 Nexus Earth Canon Archive
-
 Archive ID: UC-LOC-007
 Classification: Infrastructure Record
 Subject: Sports Complex
 Parent Location: Unity City, Caelion
 Status: CANON — LOCKED
 
-
----
 
 Sports Complex
 

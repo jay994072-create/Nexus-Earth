@@ -1,13 +1,11 @@
-
 Nexus Earth Canon Archive
-
 Archive ID: UC-SKY-001
 Classification: Landmark Record
 Subject: Sky Gardens
 Parent Location: Level 17, Nexus Diplomatic Gate Complex
 Status: CANON — LOCKED
 
----
+
 
 # Sky Gardens
 

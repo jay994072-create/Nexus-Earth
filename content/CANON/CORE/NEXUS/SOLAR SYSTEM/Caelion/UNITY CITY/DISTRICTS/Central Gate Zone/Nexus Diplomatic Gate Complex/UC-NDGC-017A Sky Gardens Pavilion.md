@@ -1,6 +1,4 @@
-
 Nexus Earth Canon Archive
-
 Archive ID: UC-NDGC-017A
 Classification: Landmark Record
 Subject: Sky Gardens Pavilion
