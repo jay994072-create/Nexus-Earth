@@ -8,9 +8,6 @@ She's tough because she's been scrapping with people since she was a kid and nev
 
 I'd tweak the conversation more toward:
 
-
----
-
 Avatar Korra-73169 rubbed her chin.
 
 "Is she tough?"

@@ -1,8 +1,6 @@
 That works, though I'd flesh it out slightly because you're introducing another "normal Earth" animal concept to a room full of people who grew up with hybrid animals.
 
 
----
-
 The Commons slowly recovered from Yukie's verdict.
 
 Barely.

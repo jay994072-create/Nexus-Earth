@@ -2,9 +2,6 @@ This is actually a good place for the conversation to pivot from science to anth
 
 I'd probably continue it like this:
 
-
----
-
 The chime sounded.
 
 The Commons paused.

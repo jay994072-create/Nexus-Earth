@@ -39,8 +39,6 @@ Which is objectively hilarious.
 I'd run it like this:
 
 
----
-
 Chief Sokka groaned.
 
 Loudly.

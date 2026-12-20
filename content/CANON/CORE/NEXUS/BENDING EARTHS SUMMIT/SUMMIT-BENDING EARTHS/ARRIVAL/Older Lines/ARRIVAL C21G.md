@@ -13,7 +13,6 @@ to
 Which is exactly the kind of thing Korra Arnook probably needs to hear.
 
 
----
 
 Officer Korra Sato-73147 glanced over from where she'd been listening.
 

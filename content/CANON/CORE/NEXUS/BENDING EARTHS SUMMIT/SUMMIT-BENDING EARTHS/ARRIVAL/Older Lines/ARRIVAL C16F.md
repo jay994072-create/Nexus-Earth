@@ -7,8 +7,6 @@ Not exaggerated.
 Just reading the incident report like she's had to explain it fifty times already.
 
 
----
-
 Officer South sighed.
 
 Loudly.

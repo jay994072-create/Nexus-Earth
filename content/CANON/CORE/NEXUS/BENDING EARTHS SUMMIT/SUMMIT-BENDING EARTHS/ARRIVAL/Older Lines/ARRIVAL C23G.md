@@ -11,8 +11,6 @@ Which implies this has happened before.
 Many times.
 
 
----
-
 Grenadier looked around the Commons.
 
 At the nervous delegates.

@@ -1,7 +1,6 @@
 🤣 Bolin's reaction is perfect because from his perspective a professional historian just appeared and volunteered to take over the explanation.
 
 
----
 
 Qi groaned.
 

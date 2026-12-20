@@ -22,8 +22,6 @@ Which is somehow even funnier.
 For a rough draft I'd run it something like:
 
 
----
-
 The doors opened again.
 
 Immediately every eye in the Commons snapped toward them.

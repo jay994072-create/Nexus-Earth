@@ -24,8 +24,6 @@ That would be Compact-controlled information and probably buried somewhere in te
 So I'd adjust the crowd situation more toward:
 
 
----
-
 Far from the Commons.
 
 Outside the Gate District.

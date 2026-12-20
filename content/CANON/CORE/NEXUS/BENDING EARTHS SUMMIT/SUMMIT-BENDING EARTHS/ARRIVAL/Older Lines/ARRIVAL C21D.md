@@ -1,8 +1,6 @@
 Oh, that's a good observation because it would genuinely unsettle the Compact linguists.
 
 
----
-
 Korra Arnook blinked.
 
 "I wish I knew what they were talking about."

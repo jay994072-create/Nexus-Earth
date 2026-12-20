@@ -1,8 +1,5 @@
 That's a good addition because Tricia would absolutely start connecting the mythology threads together for the delegates.
 
-
----
-
 Tricia nodded.
 
 "Exactly."

@@ -11,12 +11,10 @@ But by now everyone had learned that every arrival brought something unexpected.
 The display illuminated.
 
 
----
 
 ARRIVAL: EARTH-63156
 
 
----
 
 Everyone waited.
 

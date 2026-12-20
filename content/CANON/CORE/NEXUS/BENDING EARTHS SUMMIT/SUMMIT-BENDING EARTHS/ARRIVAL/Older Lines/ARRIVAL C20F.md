@@ -7,10 +7,6 @@ Instead she basically says:
 > "Don't worry, they don't use their teeth anymore. They have weapons."
 
 
-
-
----
-
 Yukie giggled loudly and sat down.
 
 "They don't bite."

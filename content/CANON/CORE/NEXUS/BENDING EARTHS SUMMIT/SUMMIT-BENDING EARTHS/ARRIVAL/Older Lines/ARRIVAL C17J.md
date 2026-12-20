@@ -7,8 +7,6 @@ For the summit scene, it should be Master P'Li-73169 or P'Li Zhong-73187, not ju
 Since we're in the Commons with the delegates, I'd write it more like:
 
 
----
-
 Far away.
 
 On Earth-63180.

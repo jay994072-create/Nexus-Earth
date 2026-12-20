@@ -1,7 +1,5 @@
 
 
----
-
 The members of all three groups present laughed and collectively shook their heads.
 
 Black Blossom immediately began adding commentary.

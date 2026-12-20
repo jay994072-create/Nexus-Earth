@@ -1,7 +1,6 @@
 🤣 This is exactly the point where the Avatar-world delegates run into the fact that a lot of Earth's mythology simply doesn't exist on their worlds.
 
 
----
 
 The various Eskas present in the Commons looked at one another.
 

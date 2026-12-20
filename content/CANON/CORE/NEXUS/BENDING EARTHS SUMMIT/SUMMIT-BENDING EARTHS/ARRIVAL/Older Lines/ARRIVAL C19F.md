@@ -1,8 +1,6 @@
  🤣 This is actually a great moment because for the first time the people from the non-bending Earths are the ones realizing they've opened a conversational rabbit hole they can't possibly explain in a single sitting.
 
 
----
-
 Korra Arnook was thinking again.
 
 That immediately worried several people.

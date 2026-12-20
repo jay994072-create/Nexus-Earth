@@ -1,7 +1,6 @@
 Here's a cleaned-up continuation that keeps all the changes we've established:
 
 
----
 
 Bolin Chen cleared his throat.
 

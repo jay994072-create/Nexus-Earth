@@ -13,9 +13,7 @@ The discussion got way out of hand.
 
 I'd probably run it like this:
 
-
----
-
+[[]]
 Dr. Kel'Raka looked back toward the holographic feeds.
 
 His eyes narrowed slightly.

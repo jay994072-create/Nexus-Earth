@@ -12,8 +12,6 @@ Una somehow failed spectacularly,
 but they still don't actually know what soccer is.
 
 
----
-
 Officer South wasn't finished.
 
 The Commons immediately became nervous.

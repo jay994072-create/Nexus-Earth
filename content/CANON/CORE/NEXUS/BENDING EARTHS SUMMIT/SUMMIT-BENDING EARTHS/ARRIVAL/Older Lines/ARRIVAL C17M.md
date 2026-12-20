@@ -12,9 +12,6 @@ to
 
 I'd probably continue it like this:
 
-
----
-
 Seawolf took a deep breath.
 
 The Commons quieted.

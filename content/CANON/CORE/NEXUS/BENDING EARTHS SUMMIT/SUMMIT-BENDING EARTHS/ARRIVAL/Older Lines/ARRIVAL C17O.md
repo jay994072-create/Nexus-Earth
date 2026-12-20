@@ -9,8 +9,6 @@ to
 I'd probably let the room build on it naturally:
 
 
----
-
 Qi raised a finger from the holocam.
 
 The Commons looked toward the display.

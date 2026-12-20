@@ -9,8 +9,6 @@ The Saurians have been Compact members for 87 years.
 They know what Twister is.
 
 
----
-
 The next group through the doors consisted of the educational and cultural delegates.
 
 Maestro Reth'Kala.

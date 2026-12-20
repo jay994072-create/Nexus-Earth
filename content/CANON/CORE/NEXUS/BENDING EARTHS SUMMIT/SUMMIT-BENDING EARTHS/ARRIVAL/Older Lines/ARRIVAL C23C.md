@@ -13,7 +13,6 @@ Well.
 Mostly normal.
 
 
----
 
 Finally—
 

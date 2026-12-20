@@ -12,9 +12,6 @@
 
 I'd clean it up into something like:
 
-
----
-
 Then the nerdier members of the Saurian delegation noticed the holographic feeds.
 
 And the people watching them.

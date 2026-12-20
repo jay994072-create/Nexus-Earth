@@ -11,8 +11,6 @@ The dogs have identified the actual important issue:
 And Naga-63180 is absolutely going to investigate.
 
 
----
-
 Then Naga-63180 noticed something.
 
 Or rather—

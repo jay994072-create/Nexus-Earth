@@ -1,7 +1,6 @@
 🤣 That exchange is perfect because Bolin lasts about half a second before giving up.
 
 
----
 
 Maggie Girty-Li shook her head.
 

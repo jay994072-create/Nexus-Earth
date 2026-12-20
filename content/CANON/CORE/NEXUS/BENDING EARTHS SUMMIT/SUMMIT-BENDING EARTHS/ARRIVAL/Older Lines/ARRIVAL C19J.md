@@ -7,8 +7,6 @@ Now she suddenly lights up because somebody asked about a topic she actually kno
 I'd probably run the next section something like:
 
 
----
-
 Yasuko Sato-63156 laughed.
 
 "There is decaf, but it's not as good. There's also other ways to drink it."

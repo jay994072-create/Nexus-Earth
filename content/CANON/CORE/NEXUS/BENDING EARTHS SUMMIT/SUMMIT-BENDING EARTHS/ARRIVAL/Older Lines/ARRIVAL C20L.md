@@ -1,8 +1,6 @@
 I'd continue it like this:
 
 
----
-
 Dr. Kel'Raka pointed.
 
 "Yet there is another issue."

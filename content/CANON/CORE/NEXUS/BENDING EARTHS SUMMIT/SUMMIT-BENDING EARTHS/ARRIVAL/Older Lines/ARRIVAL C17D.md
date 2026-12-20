@@ -20,7 +20,6 @@ So she'd get pulled into the discussion almost immediately.
 I'd tweak it like this:
 
 
----
 
 Asami Sato slowly looked around.
 

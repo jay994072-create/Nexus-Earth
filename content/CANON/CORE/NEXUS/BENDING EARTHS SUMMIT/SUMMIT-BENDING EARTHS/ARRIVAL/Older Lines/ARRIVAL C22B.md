@@ -3,7 +3,6 @@ Oh, that's a good setup because everyone assumes they know what's coming.
 Then Officer South notices something is off.
 
 
----
 
 Another chime echoed through the Commons.
 

@@ -5,8 +5,6 @@ The funniest part is that she's trying to make friends in the most direct eight-
 I'd refine the flow slightly:
 
 
----
-
 Sokka Sato furrowed his brow.
 
 "What is the point?"

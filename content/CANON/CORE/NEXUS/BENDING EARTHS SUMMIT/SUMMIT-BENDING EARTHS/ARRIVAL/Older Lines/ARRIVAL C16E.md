@@ -1,8 +1,4 @@
 
-
-
----
-
 Right about then the rest of the Earth-73251 delegation began filtering into the Commons.
 
 And immediately slowed.

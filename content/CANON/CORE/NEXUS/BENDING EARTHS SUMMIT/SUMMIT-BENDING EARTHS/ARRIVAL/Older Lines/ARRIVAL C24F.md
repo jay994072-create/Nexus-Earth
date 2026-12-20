@@ -16,8 +16,6 @@ The ending is especially good because the Asamis are basically having the same r
 Something like:
 
 
----
-
 Chief Sokka scratched his head.
 
 "What's a brand?"

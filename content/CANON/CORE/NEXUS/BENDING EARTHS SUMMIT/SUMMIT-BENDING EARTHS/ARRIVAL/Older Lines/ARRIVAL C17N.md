@@ -1,8 +1,6 @@
 This is a good place to let the room get a little more serious again, because Seawolf is essentially explaining how non-bending Earths developed religions and mythologies.
 
 
----
-
 The various Jinoras looked at one another.
 
 Thoughtfully.

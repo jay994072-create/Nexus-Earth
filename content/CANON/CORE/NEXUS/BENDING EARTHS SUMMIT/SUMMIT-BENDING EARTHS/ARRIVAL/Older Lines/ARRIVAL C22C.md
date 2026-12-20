@@ -5,7 +5,6 @@ Because Lai has an airtight defense.
 Eternity absolutely does not keep things simple.
 
 
----
 
 Lai looked around the Commons.
 

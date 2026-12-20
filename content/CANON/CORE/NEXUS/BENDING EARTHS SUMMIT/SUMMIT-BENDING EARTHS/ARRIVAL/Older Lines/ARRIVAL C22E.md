@@ -1,8 +1,6 @@
 🤣 That tracks perfectly with everything we've established about Qi.
 
 
----
-
 Jax, Mio, and Ka were all laughing.
 
 Hard.

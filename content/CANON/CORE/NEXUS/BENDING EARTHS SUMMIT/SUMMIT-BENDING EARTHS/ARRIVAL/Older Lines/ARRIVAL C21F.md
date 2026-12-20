@@ -20,7 +20,6 @@ Which everyone in the Commons has just witnessed for the last several hours. ðŸ˜
 I'd continue it like this:
 
 
----
 
 Professor Goldstein thought for a moment.
 

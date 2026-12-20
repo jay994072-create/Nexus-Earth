@@ -2,9 +2,6 @@ That flows much better because it reinforces who the experienced Compact members
 
 I'd refine it slightly:
 
-
----
-
 Officer Korra Sato-73147 listened.
 
 Generally speaking, she didn't understand a word being said.

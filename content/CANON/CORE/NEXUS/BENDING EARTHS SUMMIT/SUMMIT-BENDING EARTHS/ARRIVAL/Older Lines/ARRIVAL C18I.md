@@ -2,9 +2,6 @@ That feels very much like something one of the Tenzins or Jinoras would say, bec
 
 I'd probably run it like this:
 
-
----
-
 Jinora-73163 looked thoughtful.
 
 Very thoughtful.

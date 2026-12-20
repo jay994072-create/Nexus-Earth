@@ -11,9 +11,6 @@ Let Kel'Raka conclude that 73187 is nearly as confusing as 73160.
 
 Something like:
 
-
----
-
 Kel'Raka hissed thoughtfully.
 
 "These...conundrums..."

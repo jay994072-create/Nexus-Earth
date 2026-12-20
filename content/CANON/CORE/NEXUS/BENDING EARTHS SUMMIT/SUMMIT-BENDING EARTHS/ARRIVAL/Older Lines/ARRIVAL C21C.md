@@ -4,9 +4,6 @@ Nihongi is an actual major language on multiple Compact Earths.
 
 So from their perspective, everyone suddenly switching languages is almost as confusing as the science discussion.
 
-
----
-
 Li was the first Huang to head toward them.
 
 Her sisters immediately followed.

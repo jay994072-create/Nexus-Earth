@@ -17,8 +17,6 @@ Which is exactly what a geologist or ecologist would conclude after studying Ava
 I'd continue it like this:
 
 
----
-
 Dr. Ven'Thal then had a suspicion.
 
 A very troubling suspicion.

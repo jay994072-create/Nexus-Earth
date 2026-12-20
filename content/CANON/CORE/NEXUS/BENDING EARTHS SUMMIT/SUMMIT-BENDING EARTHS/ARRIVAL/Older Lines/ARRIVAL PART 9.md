@@ -2,15 +2,12 @@ The shimmering surface of the diplomatic gate rippled.
 
 Moments later, the first members of the Earth-73163 delegation stepped through.
 
----
 
 Security personnel.
 
----
 
 Exactly as planned.
 
----
 
 The first figure through was Chief Lin Beifong.
 

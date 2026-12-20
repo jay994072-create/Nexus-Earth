@@ -16,7 +16,6 @@ The Commons itself.
 
 There was absolutely zero chance the feeds weren't getting set up.
 
----
 
 The loud squeals were impossible to miss.
 

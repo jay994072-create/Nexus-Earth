@@ -1,8 +1,6 @@
 🤣 Oh, that's perfect because it immediately proves Korra-73163's point.
 
 
----
-
 Then Korra Arnook suddenly frowned.
 
 Thoughtfully.

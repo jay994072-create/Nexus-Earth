@@ -2,9 +2,6 @@
 
 That's exactly the moment where Una realizes she's about to lose all dignity.
 
-
----
-
 Bolin Chen was bent over laughing.
 
 Literally bent over.

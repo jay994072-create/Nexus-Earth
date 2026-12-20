@@ -1,8 +1,6 @@
 🤣 This feels very much like the room slowly realizing that Tomahawk's entire extended family might be just as dangerous.
 
 
----
-
 Seawolf laughed.
 
 Not normally.

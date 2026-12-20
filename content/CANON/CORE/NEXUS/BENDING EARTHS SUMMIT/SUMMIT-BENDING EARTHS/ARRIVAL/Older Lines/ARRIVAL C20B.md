@@ -9,8 +9,6 @@ That actually feels much more like Yukie.
 Something like:
 
 
----
-
 The first ones through the entryway were Commander Vak'Resh and his security personnel along with the two NSD liaison officers.
 
 The people from the bending worlds blinked.

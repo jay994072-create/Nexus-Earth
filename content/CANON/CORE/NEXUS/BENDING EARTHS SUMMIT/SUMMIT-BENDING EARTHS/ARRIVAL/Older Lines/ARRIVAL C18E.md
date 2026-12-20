@@ -1,8 +1,6 @@
 Absolutely. That sounds much more like a professor speaking, especially one teaching mythology, history, and anthropology.
 
 
----
-
 Tricia adjusted her glasses.
 
 The Commons settled.

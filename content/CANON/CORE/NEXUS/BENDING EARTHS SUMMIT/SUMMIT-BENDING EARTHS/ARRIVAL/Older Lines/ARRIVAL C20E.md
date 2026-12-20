@@ -19,8 +19,6 @@ Those are two very different interpretations.
 I'd run it something like:
 
 
----
-
 The next delegates through the doors were the Technical Advisors.
 
 Dr. Kel'Raka.
