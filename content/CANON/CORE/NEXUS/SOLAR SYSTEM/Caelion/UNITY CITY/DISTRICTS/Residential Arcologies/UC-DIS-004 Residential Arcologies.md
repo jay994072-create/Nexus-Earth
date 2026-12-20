@@ -1,5 +1,4 @@
 
----
 
 Nexus Earth Canon Archive
 
@@ -10,18 +9,14 @@ Parent Location: Unity City, Caelion
 Status: CANON — LOCKED
 
 
----
-
 Unity City — Residential Arcologies
 
 The Residential Arcologies are the primary population centers of Unity City.
 
-These massive, self-contained megastructures house millions of residents from across the Nexus Earth Compact, including citizens, long-term visitors, and off-world personnel.
+These massive, self-contained megastructures house thousands of residents from across the Nexus Earth Compact, including long contract workers and their families, long-term visitors, and off-world personnel.
 
-Each arcology integrates housing, commerce, infrastructure, and public services into a single vertical environment, allowing extremely high population density without uncontrolled urban expansion. They are spread into large blocks around the city itself in calculated areas for maximum efficiency, and outside, but adjacent to the major districts.
+Each arcology integrates housing, commerce, infrastructure, and public services into a vertical environment, allowing high population density without uncontrolled urban expansion.They are spread into large blocks around the city itself in calculated areas for maximum efficiency, and outside, but adjacent to the major districts.
 
-
----
 
 Purpose and Urban Function
 

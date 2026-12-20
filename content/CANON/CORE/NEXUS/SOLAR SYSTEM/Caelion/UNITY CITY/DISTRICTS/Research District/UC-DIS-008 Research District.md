@@ -1,8 +1,4 @@
-
----
-
 Nexus Earth Canon Archive
-
 Archive ID: UC-DIS-008
 Classification: Infrastructure Record
 Subject: Research District
@@ -10,7 +6,6 @@ Parent Location: Unity City, Caelion
 Status: CANON — LOCKED
 
 
----
 
 Unity City — Research District
 

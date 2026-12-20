@@ -1,5 +1,4 @@
 
----
 
 Nexus Earth Canon Archive
 
@@ -10,7 +9,6 @@ Parent Location: Unity City, Caelion
 Status: CANON — LOCKED
 
 
----
 
 Interdimensional University Complex
 
