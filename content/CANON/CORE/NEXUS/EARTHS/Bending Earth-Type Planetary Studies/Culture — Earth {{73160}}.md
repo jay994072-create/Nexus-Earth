@@ -1,13 +1,6 @@
 ---
-
-# 📁 TEMPLATE: `Earth_Culture_Template.md`
-
-Use this for **every Earth you build**.
-
-```markdown id="m9p2sd"
----
 type: culture_instance
-earth_id: 
+earth_id: "73160"
 framework: Bending_Earths_Culture_Framework
 tags:
   - earth

@@ -7,12 +7,7 @@ tags:
   - culture
 ---
 
-type: culture_instance
-earth_id: 
-framework: Bending_Earths_Culture_Framework
-tags:
-  - earth
-  - culture
+
 ---
 
 # 🌍 Culture — Earth {{}}
