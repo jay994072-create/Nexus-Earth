@@ -18,8 +18,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Iron Harmony
+## Overview
 
 Earth-73251's premier national performance organization.
 

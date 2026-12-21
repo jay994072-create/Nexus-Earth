@@ -19,8 +19,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Unity Accord
+## Overview
 
 A collaborative performance organization bringing together artists from across Earth-73169's diverse political and cultural communities.
 

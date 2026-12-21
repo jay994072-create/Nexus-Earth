@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: "Nexus Earth"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: jay994072-create.github.io/jay994072-create
+  baseUrl: "jay994072-create.github.io/Nexus-Earth"
   ignorePatterns:
     - private
     - templates

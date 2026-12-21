@@ -20,8 +20,8 @@ status: Active
 years_active:
 compact_status:
 ---
-
-# Overview
+# Tempest Pulse
+## Overview
 
 Tempest Pulse is a globally recognized performance group from Earth-73160 known for aggressive choreography, athletic stagecraft, and high-energy musical productions.
 

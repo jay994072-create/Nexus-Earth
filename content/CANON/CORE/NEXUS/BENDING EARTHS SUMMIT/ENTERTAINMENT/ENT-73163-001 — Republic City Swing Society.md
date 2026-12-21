@@ -19,8 +19,8 @@ genre:
 years_active:
 compact_recognition:
 ---
-
-# Overview
+# Republic City Swing Society
+## Overview
 
 A celebrated big band ensemble specializing in Republic Era jazz and swing traditions.
 

@@ -24,12 +24,12 @@ tier: 3
 status: Active
 ---
 
-# {{Koda James Iron Cloud}}
+# Koda James Iron Cloud
 
 ## Overview
 
 Koda is one of the most recognizable faces of the North American Indigenous entertainment industry.
-His career would benefits enormously from the continued sovereignty and cultural development of Indigenous nations on his Earth. 
+His career has benefited enormously from the continued sovereignty and cultural development of Indigenous nations on his Earth. 
 
 Indigenous cinema on his Earth has its own established studios, international distribution networks, prestigious awards and decades of cinematic history.
 
@@ -100,7 +100,18 @@ Originally from Inverness, Scotland, Britannia.
 Met Koda's grandfather during an international educational exchange.
 Maintained close connections with her Scottish relatives throughout her life.
 
-Wife: 
+Wife: Elena Rose Iron Cloud (née Little Bear)
+Age: 34
+Nationality: Plains Nations Confederation
+Ancestry: Northern Cheyenne and Crow
+Occupation: Pediatrician
+Height: 5′7″ (170 cm)
+Marriage: 11 years
+Children: Two
+
+Children
+Amelia “Millie” Iron Cloud, age 9 — outgoing, theatrical and already demonstrating her father's talent for impersonations.
+Thomas “Tommy” Iron Cloud, age 6 — fascinated by animals and determined to become a veterinarian like his grandfather.
 
 ---
 

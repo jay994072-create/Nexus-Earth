@@ -16,8 +16,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Northern Lights
+## Overview
 
 Popular folk-pop ensemble with strong appeal among family audiences.
 

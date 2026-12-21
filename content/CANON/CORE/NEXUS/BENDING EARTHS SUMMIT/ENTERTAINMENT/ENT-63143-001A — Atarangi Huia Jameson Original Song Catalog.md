@@ -12,17 +12,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-
-**Classification:** Entertainment Registry  
-**Homeworld:** Earth-63143  
-**Nation:** Aotearoa  
-**Artist:** Atarangi Huia Jameson  
-**Status:** Active
-
----
-
-# Overview
+# Atarangi Huia Jameson Original Song Catalog
+## Overview
 
 Atarangi Huia Jameson's music blends contemporary folk, Māori fusion, world music, traditional waiata, and modern orchestral influences.
 

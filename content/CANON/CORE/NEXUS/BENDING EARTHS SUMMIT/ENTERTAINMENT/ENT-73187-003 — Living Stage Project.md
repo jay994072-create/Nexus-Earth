@@ -21,8 +21,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Living Stage Project
+## Overview
 
 An experimental entertainment organization utilizing adaptive environments, holographic systems, and ECD-enhanced performances.
 

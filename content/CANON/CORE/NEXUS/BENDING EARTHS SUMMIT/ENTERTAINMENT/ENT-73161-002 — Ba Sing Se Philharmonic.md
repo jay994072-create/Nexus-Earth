@@ -20,8 +20,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Ba Sing Se Philharmonic
+## Overview
 
 The Ba Sing Se Philharmonic is the premier orchestral institution of Earth-73161 and one of the most respected musical organizations in the Four Nations.
 

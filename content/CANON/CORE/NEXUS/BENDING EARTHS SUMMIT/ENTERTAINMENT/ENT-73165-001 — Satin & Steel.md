@@ -20,7 +20,7 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
+# Satin & Steel
 ## Overview
 
 One of Republic City's most elegant performance groups.

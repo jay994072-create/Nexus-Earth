@@ -24,8 +24,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Stone and Sky
+## Overview
 
 Stone and Sky is one of Earth-88412's most successful musical groups.
 

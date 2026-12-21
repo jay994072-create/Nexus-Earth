@@ -18,8 +18,8 @@ genre:
 years_active:
 compact_recognition: New
 ---
-
-# Overview
+# Purple Regency Revue
+## Overview
 
 A large-scale performance company combining music, dance, theatrical production, and engineering innovation.
 

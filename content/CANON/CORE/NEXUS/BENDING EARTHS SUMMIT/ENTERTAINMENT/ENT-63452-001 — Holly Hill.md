@@ -25,7 +25,6 @@ compact_recognition:
 tier: 3
 status: Active
 ---
-
 # Holly Hill
 
 ## Overview

@@ -16,8 +16,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Open Sky
+## Overview
 
 A respected folk ensemble known for reflective lyrics and themes of freedom, responsibility, and personal growth.
 

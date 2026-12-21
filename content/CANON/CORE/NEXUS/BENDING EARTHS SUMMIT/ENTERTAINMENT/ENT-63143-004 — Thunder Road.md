@@ -19,8 +19,8 @@ status: Active
 years_active:
 compact_recognition:
 ---
-
-## Overview
+# Thunder Road
+# Overview
 
 Thunder Road is one of Earth-63143's most recognizable heritage metal acts.
 

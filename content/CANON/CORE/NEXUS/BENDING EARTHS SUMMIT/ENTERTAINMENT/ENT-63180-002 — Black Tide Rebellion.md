@@ -19,7 +19,9 @@ status: Active
 years_active:
 compact_recognition:
 ---
-# Overview
+# Black Tide Rebellion
+
+## Overview
 
 Black Tide Rebellion is one of Earth-63180's most successful alternative music acts.
 

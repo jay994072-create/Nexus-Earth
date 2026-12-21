@@ -24,7 +24,7 @@ status: Active
 years_active: "2"
 compact_recognition: New
 ---
-
+# The Bandits
 ## Overview
 
 The Bandits is a rising youth rock band from Earth-63180.

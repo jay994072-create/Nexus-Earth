@@ -20,6 +20,7 @@ years_active:
 compact_recognition:
 genre:
 ---
+# Eternity
 # Overview
 
 Eternity is one of the most recognizable musical acts originating from Earth-73160 and is widely regarded as one of the world's premier performance groups.

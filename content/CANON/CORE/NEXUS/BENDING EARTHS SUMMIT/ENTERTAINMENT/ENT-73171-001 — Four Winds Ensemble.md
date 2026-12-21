@@ -19,8 +19,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Four Winds Ensemble
+## Overview
 
 A cultural performance organization representing the traditions of all four nations.
 

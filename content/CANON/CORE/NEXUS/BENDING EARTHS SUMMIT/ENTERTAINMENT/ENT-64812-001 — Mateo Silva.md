@@ -27,7 +27,6 @@ compact_recognition:
 tier: 3
 status: Active
 ---
-
 # Mateo "Teo" Silva
 
 ## Overview

@@ -17,8 +17,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Republic Crown
+## Overview
 
 A highly polished contemporary music group known for professionalism and broad national popularity.
 

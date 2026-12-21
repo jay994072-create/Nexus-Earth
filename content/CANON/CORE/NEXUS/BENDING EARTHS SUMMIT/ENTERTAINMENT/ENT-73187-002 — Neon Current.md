@@ -21,8 +21,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Neon Current
+## Overview
 
 A future-pop and electronic ensemble with a strong youth following across Earth-73187.
 

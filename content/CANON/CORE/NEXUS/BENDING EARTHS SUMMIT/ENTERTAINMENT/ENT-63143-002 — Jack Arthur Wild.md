@@ -26,8 +26,8 @@ tier: 3
 years_active:
 compact_recognition:
 ---
-
-# Overview
+# Jack Arthur Wild
+## Overview
 
 Jack Arthur Wild is among the most successful recording artists in Earth-63143 history.
 

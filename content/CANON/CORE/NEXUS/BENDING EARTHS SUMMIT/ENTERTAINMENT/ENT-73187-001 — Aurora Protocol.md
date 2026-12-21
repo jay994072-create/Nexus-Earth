@@ -21,8 +21,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Aurora Protocol
+## Overview
 
 One of the most technologically sophisticated performance groups in the Compact.
 

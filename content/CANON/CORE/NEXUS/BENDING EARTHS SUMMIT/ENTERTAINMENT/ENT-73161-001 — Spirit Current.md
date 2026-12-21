@@ -20,7 +20,9 @@ genre:
 years_active:
 compact_recognition: New
 ---
-# Overview 
+# Spirit Current
+
+## Overview 
 
 Spirit Current is one of the most successful contemporary musical groups on Earth-73161.
 

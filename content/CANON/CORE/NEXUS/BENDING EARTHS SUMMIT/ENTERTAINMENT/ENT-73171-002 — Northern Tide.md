@@ -21,8 +21,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Northern Tide
+## Overview
 
 A contemporary folk group known for strong harmonies and Northern Water Tribe influences.
 

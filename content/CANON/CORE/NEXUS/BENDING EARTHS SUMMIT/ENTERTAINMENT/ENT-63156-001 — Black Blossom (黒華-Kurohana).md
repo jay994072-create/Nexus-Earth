@@ -25,8 +25,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# Black Blossom (黒華-Kurohana)
+## Overview
 
 Black Blossom (黒華, *Kurohana*) is one of the most successful musical acts from Earth-63156 and among the most recognizable Japanese performers currently touring throughout Nexus Earth Compact space.
 

@@ -17,8 +17,8 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
-# Overview
+# The Dragon Flats
+## Overview
 
 A younger generation ensemble blending traditional swing influences with a more jazz style performance 
 

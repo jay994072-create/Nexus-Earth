@@ -20,7 +20,7 @@ canon_status: LOCKED
 tier: 3
 status: Active
 ---
-
+# Horizon Line
 ## Overview
 
 A contemporary rock group known for themes of community, family, and national unity.
