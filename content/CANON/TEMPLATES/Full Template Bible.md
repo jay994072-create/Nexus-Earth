@@ -1,12 +1,7 @@
-
----
-
 Nexus Earth Canon Database (NEC)
 
 Standard Entry Template
 
-
----
 
 1. World File
 
