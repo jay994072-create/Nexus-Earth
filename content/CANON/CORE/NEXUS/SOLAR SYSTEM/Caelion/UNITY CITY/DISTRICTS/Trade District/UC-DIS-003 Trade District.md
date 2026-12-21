@@ -1,9 +1,12 @@
-Nexus Earth Canon Archive
-Archive ID: UC-DIS-003
-Classification: Infrastructure Record
-Subject: Trade District
-Parent Location: Unity City, Caelion
-Status: CANON — LOCKED
+---
+type: District
+district: Trade District
+district_id: UC-003
+parent_location: Unity City
+tier: 3
+canon_status: CANON — LOCKED
+---
+
 
 
 
