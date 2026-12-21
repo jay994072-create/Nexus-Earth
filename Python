@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Nexus Earth Archive Validator • Python 3.9+ and PyYAML.
+Run python nexus_check.py content from your Quartz repo. Exit 0 = no
+errors, 1 = unresolved errors, 2 = invocation/report failure. Warnings
+alone do not block. This checks YAML, not the entire Quartz build.
+Backups mirror paths relative to the scanned directory. To undo, copy
+the desired original from the printed backup folder over the edited note.
+"""
+import argparse, os, re, stat, tempfile, sys
+from pathlib import Path
+try:
+    import yaml
+except ImportError:
+    sys.exit("Install PyYAML with python -m pip install PyYAML")
+
+DATE = re.compile(r"\d{3,4}-\d{2}-\d{2}-\d{2}")
+FIELDS = {"date","created","modified","updated","published","publishDate","lastmod","lastModified","datePublished","dateModified"}
+SKIP = {".git",".obsidian",".trash","node_modules",".quartz-cache"}
+def inspect(source, headers=False, dates=False):
+    issues = []
+    def add(level, line, message):
+        issues.append((level,line,message))
+    bom = source[:1] if source.startswith('\ufeff') else ''
+    lines = source[len(bom):].splitlines(True)
+    if not lines or lines[0].rstrip() != '---':
+        return issues,source
+    end = next((i for i in range(1,len(lines)) if lines[i].rstrip()=='---'),None)
+    if end is None:
+        add("ERROR",1,"Missing closing --- or opening horizontal rule. Review manually.")
+        return issues,source
+    data = ''.join(lines[1:end])
+    visible = [s.strip() for s in lines[1:end] if s.strip()]
+    if (len(visible)==4 and visible[0]=='Nexus Earth Canon Archive'
+        and re.fullmatch(r'Archive ID:\s+[A-Za-z0-9_-]+',visible[1])
+        and re.fullmatch(r'Classification:\s+.+',visible[2])
+        and re.fullmatch(r'[\w (&),.\x27’/–—-]+',visible[3])):
+        add("ERROR",1,"Decorative archive header. --fix-headers removes opening divider only.")
+        return issues, (bom+''.join(lines[1:]) if headers else source)
+    try:
+        root = yaml.compose(data, Loader=yaml.SafeLoader)
+    except yaml.YAMLError as exc:
+        mark = getattr(exc,'problem_mark',None)
+        add("ERROR",mark.line+2 if mark else 1,
+            (getattr(exc,'problem',None) or str(exc)) +
+            (f" (column {mark.column+1})" if mark else ""))
+        return issues,source
+    if root is None:
+        return issues,source
+    if not isinstance(root,yaml.MappingNode):
+        add("ERROR",root.start_mark.line+2,"Expected YAML properties. Check for a decorative header.")
+        return issues,source
+    visited = set()
+    edits = []
+    names = {k.value for k,v in root.value if isinstance(k,yaml.ScalarNode)}
+    def walk(node):
+        if id(node) in visited:
+            return
+        visited.add(id(node))
+        if isinstance(node,yaml.SequenceNode):
+            for item in node.value:
+                walk(item)
+        if not isinstance(node,yaml.MappingNode):
+            return
+        seen = {}
+        for key,val in node.value:
+            n = key.start_mark.line+2
+            if not isinstance(key,yaml.ScalarNode):
+                add("ERROR",n,"Complex property key. Check unquoted wikilinks.")
+                continue
+            name = key.value
+            if name in seen:
+                add("ERROR",n,f"Duplicate {name!r}, first on line {seen[name]}")
+            seen[name] = n
+            if node is root and name in FIELDS and isinstance(val,yaml.ScalarNode) and DATE.fullmatch(val.value):
+                target = "nsc_"+name
+                line = lines[n-1]
+                match = re.fullmatch(re.escape(name)+r"""([ ]*:[ ]*)(['"]?)"""+re.escape(val.value)+r"""\2([ \t]*(?:#[^\r\n]*)?)(\r?\n)?""",line)
+                if match and target not in names and not root.flow_style:
+                    edits.append((n-1,target+match[1]+'"'+val.value+'"'+match[3]+(match[4] or "")))
+                    message = f"--fix-dates moves {name} to {target}"
+                else:
+                    message = "Review manually for complex syntax or existing "+target
+                add("WARN",n,f"Possible NSC date {val.value}. {message}")
+            walk(val)
+    walk(root)
+    if dates and not any(i[0]=='ERROR' for i in issues):
+        for idx,replacement in edits:
+            lines[idx] = replacement
+    return issues,bom+''.join(lines)
+
+def replace(path, old, new, backup):
+    backup.parent.mkdir(parents=True,exist_ok=True)
+    with backup.open('xb') as out:
+        out.write(old)
+        out.flush()
+        os.fsync(out.fileno())
+    mode = path.stat().st_mode
+    with tempfile.NamedTemporaryFile(dir=path.parent,delete=False) as out:
+        temp = Path(out.name)
+        try:
+            out.write(new)
+            out.flush()
+            os.fsync(out.fileno())
+            out.close()
+            temp.chmod(stat.S_IMODE(mode))
+            if path.is_symlink() or path.read_bytes()!=old:
+                raise OSError("Note changed since scan. Skipped.")
+            os.replace(temp,path)
+        finally:
+            temp.unlink(missing_ok=True)
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__,formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("folder",type=Path,help="Quartz content folder or Obsidian vault")
+    parser.add_argument("--fix-headers",action="store_true",help="Remove opening --- from recognized four-line Nexus archive headers")
+    parser.add_argument("--fix-dates",action="store_true",help="Rename simple NSC date fields with nsc_ prefix. Check Obsidian queries first.")
+    parser.add_argument("--report",type=Path,help="Create a new UTF-8 text report. Existing files are protected.")
+    args = parser.parse_args()
+    root = args.folder.expanduser().resolve()
+    if not root.is_dir():
+        parser.error("Folder not found: "+str(root))
+    report = None
+    if args.report:
+        try:
+            report = args.report.expanduser().open("x",encoding="utf8")
+        except OSError as exc:
+            parser.error(str(exc))
+    totals = dict(files=0,changed=0,errors=0,warnings=0)
+    def log(s):
+        print(s)
+        if report:
+            print(s,file=report,flush=True)
+    def failure(exc):
+        totals['errors']+=1
+        log("ERROR "+str(exc))
+    backup = None
+    log("Scanning "+str(root))
+    for base,folders,files in os.walk(root,onerror=failure):
+        folders[:] = sorted(d for d in folders if d not in SKIP and not d.startswith('nexus-backup-'))
+        for file in sorted(files):
+            path = Path(base)/file
+            if path.suffix.lower() not in {'.md','.markdown'} or path.is_symlink():
+                continue
+            rel = path.relative_to(root)
+            totals['files']+=1
+            try:
+                old = path.read_bytes()
+                source = old.decode('utf8')
+                issues,new = inspect(source,args.fix_headers,args.fix_dates)
+                if new!=source:
+                    remaining,_ = inspect(new)
+                    if any(i[0]=='ERROR' for i in remaining):
+                        raise ValueError("Proposed repair failed verification")
+                    if backup is None:
+                        home = Path.home()
+                        if home==root or root in home.parents:
+                            raise ValueError("Scan a narrower folder so backups stay outside it")
+                        backup = Path(tempfile.mkdtemp(prefix="nexus-backup-",dir=home))
+                        log("Originals saved under "+str(backup))
+                    replace(path,old,new.encode('utf8'),backup/rel)
+                    totals['changed']+=1
+                    log(f"FIXED {rel} • "+("removed opening divider" if len(new)<len(source) else "renamed NSC date field(s)"))
+                    issues = remaining
+                for level,n,msg in issues:
+                    totals['errors' if level=='ERROR' else 'warnings']+=1
+                    log(f"{level} {rel}:{n}  {msg}")
+            except (OSError,ValueError,RecursionError,OverflowError) as exc:
+                failure(f"{rel}: {exc}")
+    if not totals['files']:
+        failure("No Markdown files found. Check the folder.")
+    log(" | ".join(f"{key}: {value}" for key,value in totals.items()))
+    if report:
+        report.close()
+    return int(bool(totals['errors']))
+if __name__=="__main__":
+    sys.exit(main())

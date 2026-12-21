@@ -1,18 +1,12 @@
-
-
 ---
-
-Nexus Earth Canon Archive
-
-Archive ID: UC-DIS-003B
-Classification: Infrastructure Record
-Subject: Crimson Quarter
-Parent Location: Unity City, Caelion
-Status: CANON — LOCKED
-
-
+type: Nexus Earth Canon Archive
+district_id: UC-DIS-003B
+district_name: Crimson Quarter
+classification: District Record
+parent_location: Unity City Trade District
+tier:
+canon_status: CANON — LOCKED
 ---
-
 The Crimson Quarter 
 
 The Crimson Quarter is the regulated nightlife and adult entertainment district sector of Unity City.
@@ -53,7 +47,7 @@ All operations require certification and continuous compliance monitoring under 
 
 Interdimensional Accommodation
 
-Given the multiversal population of Unity City, the Crimson Quarter's facilities are designed to support a wide variety of biological and environmental needs.
+Given the multiversal population of Unity City, the Crimson Quarter's facilities are designed to allow support to a wide variety of biological and environmental needs.
 
 Adaptations may include:
 
