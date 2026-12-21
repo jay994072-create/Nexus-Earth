@@ -123,3 +123,14 @@ Expected role: Guest presenter and cultural representative.
 
 # Legacy
 
+Koda Iron Cloud is widely regarded as one of his generation's most influential Indigenous actors, whose work has helped introduce the cinematic traditions of the Plains Nations Confederation to audiences throughout the Compact.
+His performances have generated considerable interest among audiences from Earths where Indigenous nations experienced extensive colonization, cultural suppression, and displacement. For many, his films provide a fascinating glimpse into a world where Indigenous societies retained their sovereignty and developed thriving contemporary cultural, political, and entertainment industries.
+Koda has also become an outspoken advocate for Indigenous filmmakers, screenwriters, and performers across multiple Earths, encouraging collaborative productions, cultural exchanges, and the preservation of Indigenous languages through entertainment.
+Despite his considerable success, Koda remains deeply connected to his family, community, and cultural heritage. He considers his greatest professional achievement to be the growing number of young Indigenous performers who credit his work with inspiring them to pursue careers in the performing arts.
+
+---
+
+**End of Record — ACT-63143-001**
+
+**Canon Status:** CANON — LOCKED
+
