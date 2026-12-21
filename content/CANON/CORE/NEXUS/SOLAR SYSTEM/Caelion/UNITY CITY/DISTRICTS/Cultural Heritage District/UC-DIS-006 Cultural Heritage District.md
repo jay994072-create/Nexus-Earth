@@ -1,17 +1,12 @@
-
 ---
-
-Nexus Earth Canon Archive
-
-Archive ID: UC-DIS-006
-Classification: Infrastructure Record
-Cultural Heritage District
-Parent Location: Unity City, Caelion
-Status: CANON — LOCKED
-
-
+type: Nexus Earth Canon Archive
+district_id: UC-DIS-006
+district_name: Cultural Heritage District
+classification: District Record
+parent_location: Unity City
+tier:
+canon_status: CANON — LOCKED
 ---
-
 Cultural Heritage District
 
 The Cultural Heritage District is the primary center for historical preservation, cultural memory, and artistic expression within Unity City.
