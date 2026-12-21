@@ -1,0 +1,114 @@
+---
+document_id: ACT-63143-001
+title: Koda Iron Cloud
+classification: Minor Character
+homeworld: Earth-
+nation: Plains Nations Confederation
+category: Actor Profile
+full_name: Koda James Iron Cloud
+iwi/lineage:
+whānau/family:
+age: 36
+occupation:
+  - Actor
+genre:
+relationship_status: Married
+partner:
+residence:
+  - Frequently travels between worlds and internationally 
+status_level: Interworld Celebrity
+years_active: "17"
+canon_status: LOCKED
+compact_recognition:
+tier: 3
+status: Active
+---
+
+# {{Koda James Iron Cloud}}
+
+## Overview
+
+Koda is one of the most recognizable faces of the North American Indigenous entertainment industry.
+His career would benefits enormously from the continued sovereignty and cultural development of Indigenous nations on his Earth. 
+
+Indigenous cinema on his Earth has its own established studios, international distribution networks, prestigious awards and decades of cinematic history.
+
+Koda is equally comfortable starring in contemporary crime dramas, historical epics, political thrillers and science fiction.
+
+---
+# Life
+Birthplace: Ȟe Sápa
+Koda grew up immersed in all three branches of his heritage. Summers were frequently divided between his paternal and maternal families, with occasional extended visits to Scotland.
+His father's profession instilled a lifelong affection for animals and considerable experience with horses, while his mother's involvement in theater introduced him to acting.
+He has a particular fondness for Scottish folk music and the ability to play the fiddle, something he learned from his grandmother.
+One amusing little personality trait is his ability to slip into an exceptionally convincing Highland Scottish accent whenever he's impersonating his grandmother, much to the surprise of interviewers unfamiliar with his ancestry.
+
+---
+
+# Typical Acting Roles
+
+- Tribal and national law enforcement officers
+- Military commanders
+- Historical political and military leaders
+- Contemporary family patriarchs
+- Wilderness rescue specialists
+- Political figures and diplomats
+- Space exploration commanders
+- Morally complicated antagonists
+
+
+
+---
+
+# Public Reputation
+
+
+---
+
+# Personality
+
+- Calm and approachable.
+- Possesses an extremely dry sense of humor.
+- Fiercely protective of his family's privacy.
+- Enjoys horseback riding, fishing, cooking and basketball.
+- Particularly supportive of aspiring Indigenous actors and filmmakers.
+- Absolutely incapable of resisting a well-executed practical joke.
+- Has a surprisingly good singing voice, which he refuses to use professionally.
+
+---
+
+# Nexus Era
+
+
+
+---
+
+# Relationships & Family
+
+Father — Daniel Iron Cloud
+Oglala Lakota.
+Large-animal veterinarian specializing in horses and bison.
+Quiet, practical, with a wonderfully understated sense of humor.
+
+Mother — Margaret “Maggie” Iron Cloud
+Northern Arapaho and Britannian-Scottish.
+Literature and performing arts instructor.
+Responsible for introducing Koda to theatrical performance at an early age.
+
+Maternal grandmother — Fiona MacKenzie
+Originally from Inverness, Scotland, Britannia.
+Met Koda's grandfather during an international educational exchange.
+Maintained close connections with her Scottish relatives throughout her life.
+
+Wife: 
+
+---
+
+# Summit Concert
+
+Expected role: Guest presenter and cultural representative.
+
+---
+
+# Legacy
+
