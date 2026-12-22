@@ -6,7 +6,7 @@ homeworld: Earth-
 nation: Plains Nations Confederation
 category: Actor Profile
 full_name: Koda James Iron Cloud
-iwi/lineage:
+iwi/lineage: Oglala Lakota, Northern Arapaho, Northern Cheyenne, Crow, Britannian-Scottish
 whānau/family:
 age: 36
 occupation:
@@ -23,7 +23,6 @@ compact_recognition:
 tier: 3
 status: Active
 ---
-
 # Koda James Iron Cloud
 
 ## Overview
@@ -37,10 +36,15 @@ Koda is equally comfortable starring in contemporary crime dramas, historical ep
 
 ---
 # Life
+
 Birthplace: Ȟe Sápa
+
 Koda grew up immersed in all three branches of his heritage. Summers were frequently divided between his paternal and maternal families, with occasional extended visits to Scotland.
+
 His father's profession instilled a lifelong affection for animals and considerable experience with horses, while his mother's involvement in theater introduced him to acting.
+
 He has a particular fondness for Scottish folk music and the ability to play the fiddle, something he learned from his grandmother.
+
 One amusing little personality trait is his ability to slip into an exceptionally convincing Highland Scottish accent whenever he's impersonating his grandmother, much to the surprise of interviewers unfamiliar with his ancestry.
 
 ---
@@ -55,8 +59,6 @@ One amusing little personality trait is his ability to slip into an exceptionall
 - Political figures and diplomats
 - Space exploration commanders
 - Morally complicated antagonists
-
-
 
 ---
 
@@ -85,22 +87,22 @@ One amusing little personality trait is his ability to slip into an exceptionall
 
 # Relationships & Family
 
-Father — Daniel Iron Cloud
+**Father — Daniel Iron Cloud**
 Oglala Lakota.
 Large-animal veterinarian specializing in horses and bison.
 Quiet, practical, with a wonderfully understated sense of humor.
 
-Mother — Margaret “Maggie” Iron Cloud
+**Mother — Margaret “Maggie” Iron Cloud**
 Northern Arapaho and Britannian-Scottish.
 Literature and performing arts instructor.
 Responsible for introducing Koda to theatrical performance at an early age.
 
-Maternal grandmother — Fiona MacKenzie
+**Maternal grandmother — Fiona MacKenzie**
 Originally from Inverness, Scotland, Britannia.
 Met Koda's grandfather during an international educational exchange.
 Maintained close connections with her Scottish relatives throughout her life.
 
-Wife: Elena Rose Iron Cloud (née Little Bear)
+**Wife: Elena Rose Iron Cloud (née Little Bear)**
 Age: 34
 Nationality: Plains Nations Confederation
 Ancestry: Northern Cheyenne and Crow
@@ -109,9 +111,9 @@ Height: 5′7″ (170 cm)
 Marriage: 11 years
 Children: Two
 
-Children
-Amelia “Millie” Iron Cloud, age 9 — outgoing, theatrical and already demonstrating her father's talent for impersonations.
-Thomas “Tommy” Iron Cloud, age 6 — fascinated by animals and determined to become a veterinarian like his grandfather.
+**Children:** 
+**Amelia “Millie” Iron Cloud**, age 9 — outgoing, theatrical and already demonstrating her father's talent for impersonations.
+**Thomas “Tommy” Iron Cloud**, age 6 — fascinated by animals and determined to become a veterinarian like his grandfather.
 
 ---
 
@@ -124,13 +126,20 @@ Expected role: Guest presenter and cultural representative.
 # Legacy
 
 Koda Iron Cloud is widely regarded as one of his generation's most influential Indigenous actors, whose work has helped introduce the cinematic traditions of the Plains Nations Confederation to audiences throughout the Compact.
-His performances have generated considerable interest among audiences from Earths where Indigenous nations experienced extensive colonization, cultural suppression, and displacement. For many, his films provide a fascinating glimpse into a world where Indigenous societies retained their sovereignty and developed thriving contemporary cultural, political, and entertainment industries.
+
+His performances have generated considerable interest among audiences from Earths where Indigenous nations experienced extensive colonization, cultural suppression, and displacement.
+
+For many, his films provide a fascinating glimpse into a world where Indigenous societies retained their sovereignty and developed thriving contemporary cultural, political, and entertainment industries.
+
 Koda has also become an outspoken advocate for Indigenous filmmakers, screenwriters, and performers across multiple Earths, encouraging collaborative productions, cultural exchanges, and the preservation of Indigenous languages through entertainment.
-Despite his considerable success, Koda remains deeply connected to his family, community, and cultural heritage. He considers his greatest professional achievement to be the growing number of young Indigenous performers who credit his work with inspiring them to pursue careers in the performing arts.
+
+Despite his considerable success, Koda remains deeply connected to his family, community, and cultural heritage. 
+
+He considers his greatest professional achievement to be the growing number of young Indigenous performers who credit his work with inspiring them to pursue careers in the performing arts.
 
 ---
 
-**End of Record — ACT-63143-001**
+**End of Record:** ACT-63143-001
 
 **Canon Status:** CANON — LOCKED
 
