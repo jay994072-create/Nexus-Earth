@@ -102,13 +102,6 @@ By twenty-eight, he had secured his first leading role in a major action product
 - Known for supporting stunt performers and advocating for their professional recognition.
 - Enjoys making fun of the increasingly ridiculous situations his cinematic characters survive.
 
-
----
-
-# Nexus Era
-
-Dec is an enormous fan of professional combat sports, and is quite familiar with various teams and fighters. Has been seen hanging out often with Team Warrior (Earth-63180) among others.
-
 ---
 
 # Relationships & Family 
@@ -161,9 +154,13 @@ Isla is an enormous fan of Team Warrior (Earth-63180).
 
 ---
 
+# Nexus Era
+
+Dec is an enormous fan of professional combat sports, and is quite familiar with various teams and fighters. Has been seen hanging out often with Team Warrior (Earth-63180) among others.
+
+---
+
 # Summit Concert
-
-
 
 Expected role: Guest presenter, celebrity host and special guest participant.
 
@@ -174,8 +171,6 @@ His considerable popularity across multiple Earths, combined with his outgoing p
 An enthusiastic supporter of professional combat sports, Dec is also expected to participate in promotional appearances alongside several of the Summit's visiting athletes, including members of Team Warrior.
 
 His daughter, Isla, has reportedly provided him with a rather extensive list of individuals whose autographs he is expected to acquire during his visit.
-
-
 
 ---
 
