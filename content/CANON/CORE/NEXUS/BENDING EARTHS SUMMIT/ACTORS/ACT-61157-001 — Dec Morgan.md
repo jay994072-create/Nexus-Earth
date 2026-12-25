@@ -6,7 +6,7 @@ homeworld: Earth-61157
 nation: British Commonwealth (Welsh)
 category: Actor Profile
 full_name: Declan Alexander Morgan
-iwi/lineage:
+iwi/lineage: Samoan, Welsh, Irish
 whānau/family:
 age: 43
 occupation:
@@ -45,6 +45,8 @@ He's performed a considerable portion of his own stunt work, although several ac
 ---
 
 # Life
+
+**Birthplace: Cardiff, Wales** 
 
 Dec was born and raised in Cardiff, Wales, in a household that enthusiastically embraced its Welsh, Irish and Samoan heritage. His childhood included frequent visits to relatives in Ireland and extended stays with his maternal family in Samoa.
 
@@ -124,27 +126,27 @@ Introduced Dex to cooking and baking.
 Possesses an exceptionally formidable personality despite her comparatively short stature.
 
 **Younger Sister — Carys Moana Morgan**
-Age 39.
-Veterinary surgeon.
+**Age:** 39
+**Occupation:** Veterinary surgeon.
 Married with three children.
 Frequently responsible for finding homes for the animals Dex rescues.
 Takes considerable pleasure in embarrassing her internationally famous older brother.
 
 **Former Wife — Siân Elizabeth Davies**
-Age: 41
-Ancestry: Welsh
-Occupation: Architectural designer
-Marriage duration: 12 years
-Divorced: Four years ago
+**Age:** 41
+**Ancestry:** Welsh
+**Occupation:** Architectural designer
+**Marriage duration:** 12 years
+**Divorced:** Four years ago
 
 Dec and Siân met before his international acting career took off. Increasingly demanding production schedules and prolonged periods away from home eventually contributed to the dissolution of their marriage.
 
 Their separation was amicable, and they maintain a close friendship and cooperative parenting relationship.
 
 **Daughter — Isla Leilani Morgan**
-Age: 14
-Interests: Gymnastics, photography, baking, martial arts and horseback riding.
-Personality: Outgoing, sarcastic, adventurous and fiercely independent.
+**Age:** 14
+**Interests:** Gymnastics, photography, baking, martial arts and horseback riding.
+**Personality:** Outgoing, sarcastic, adventurous and fiercely independent.
 
 Isla is exceptionally close to her father and has inherited his mischievous sense of humor. She takes considerable pleasure in reminding him that his cinematic accomplishments have absolutely no bearing on his ability to help with her mathematics homework.
 

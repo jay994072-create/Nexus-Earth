@@ -3,10 +3,10 @@ document_id: ACT-63156-001
 title: Alexandra J. Poole
 classification: Actor File
 homeworld: Earth-63156
-nation:
+nation: Great Britain
 category: Actor Profile
 full_name: Alexandra Poole
-iwi/lineage:
+iwi/lineage: English, Jamaican, French
 whānau/family:
 age: 32
 occupation:
@@ -99,8 +99,6 @@ She is also well known for maintaining friendships with former cast members and 
 
 Her younger siblings have occasionally complicated her carefully maintained public image by sharing childhood photographs and recounting particularly embarrassing family stories during interviews.
 
-
-
 ---
 
 # Personality
@@ -122,20 +120,20 @@ As an actress, Alexandra has portrayed dozens of characters in passionate, sweep
 # Relationships & Family
 
 **Father — Nicholas Edward Poole**
-Age: 60
-Ancestry: English and Jamaican
-Birthplace: London, England
-Occupation: Professor of English literature
+**Age:** 60
+**Ancestry:** English and Jamaican
+**Birthplace:** London, England
+**Occupation:** Professor of English literature
 
 Nicholas introduced Alexandra to classical literature, poetry and theatrical history at an early age. He remains particularly proud of her accomplishments in classical theater and possesses an extensive collection of recordings of her earliest performances.
 
 He is also responsible for Alexandra's exceptionally dry sense of humor and competitive approach to family board games.
 
 **Mother — Isabelle Marie Poole (née Laurent)**
-Age: 57
-Ancestry: French
-Birthplace: Lyon, France
-Occupation: Interior architect and designer
+**Age:** 57
+**Ancestry:** French
+**Birthplace:** Lyon, France
+**Occupation:** Interior architect and designer
 
 Isabelle relocated to London during her university years, where she eventually met Nicholas.
 
@@ -144,20 +142,20 @@ She encouraged Alexandra's appreciation of art, architecture, fashion and photog
 Isabelle remains one of Alexandra's closest confidantes and possesses an extraordinary ability to determine when her daughter is withholding information about her personal life.
 
 **Younger Brother — Benjamin Nicholas Poole**
-Age: 29
-Nickname: Ben
-Occupation: Civil engineer
-Marital status: Married
-Children: One daughter
+**Age:** 29
+**Nickname:** Ben
+**Occupation:** Civil engineer
+**Marital status:** Married
+**Children:** One daughter
 
 Benjamin maintains a close relationship with Alexandra and takes considerable pleasure in reminding her that international celebrity status does not exempt her from family responsibilities.
 
 His daughter, **Olivia Rose Poole**, age four, is thoroughly spoiled by her Auntie Alex.
 
 **Younger Sister — Charlotte Élodie Poole**
-Age: 24
-Nickname: Charlie
-Occupation: Wildlife photographer
+**Age:** 24
+**Nickname:** Charlie
+**Occupation:** Wildlife photographer
 
 Adventurous, outspoken and considerably less reserved than her older sister, Charlotte is responsible for many of Alexandra's more memorable experiences outside the entertainment industry.
 
@@ -166,30 +164,30 @@ She frequently travels throughout the Compact on photographic assignments and ha
 Charlotte considers Alexandra's inability to recognize romantic interest a source of endless entertainment.
 
 **Paternal Grandfather — Arthur William Poole**
-Age: 84
-Birthplace: Bath, England
-Occupation: Retired railway engineer
+**Age:** 84
+**Birthplace:** Bath, England
+**Occupation:** Retired railway engineer
 
 An enthusiastic gardener responsible for Alexandra's enduring love of roses and ornamental gardening.
 
 **Paternal Grandmother — Marcia Elaine Poole (née Campbell)**
-Age: 82
-Birthplace: Kingston, Jamaica
-Occupation: Retired primary school headmistress
+**Age:** 82
+**Birthplace:** Kingston, Jamaica
+**Occupation:** Retired primary school headmistress
 
 Marcia introduced Alexandra to Jamaican cooking, music, family traditions and storytelling. She remains the unquestioned authority at extended family gatherings and has never demonstrated the slightest hesitation in correcting her internationally famous granddaughter's manners.
 
 **Maternal Grandfather — Philippe André Laurent**
-Age: 83
-Birthplace: Lyon, France
-Occupation: Retired architect
+**Age:** 83
+**Birthplace:** Lyon, France
+**Occupation:** Retired architect
 
 Philippe introduced Alexandra to historical architecture and European art during childhood visits to France.
 
 **Maternal Grandmother — Geneviève Claire Laurent (née Moreau)**
-Age: 80
-Birthplace: Avignon, France
-Occupation: Retired ballet instructor
+**Age:** 80
+**Birthplace:** Avignon, France
+**Occupation:** Retired ballet instructor
 
 Geneviève encouraged Alexandra's early interest in ballet and provided supplementary instruction during her childhood visits to France.
 

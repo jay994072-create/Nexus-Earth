@@ -115,24 +115,24 @@ Literature and performing arts instructor.
 Responsible for introducing Koda to theatrical performance at an early age.
 
 **Wife: Elena Rose Iron Cloud (née Little Bear)**
-Age: 34
-Nationality: Plains Nations Confederation
-Ancestry: Northern Cheyenne and Crow
-Occupation: Pediatrician
-Height: 5′7″ (170 cm)
-Marriage: 11 years
-Children: Two
+**Age:** 34
+**Nationality:** Plains Nations Confederation
+**Ancestry:** Northern Cheyenne and Crow
+**Occupation:** Pediatrician
+**Height:** 5′7″ (170 cm)
+**Marriage:** 11 years
+**Children:** Two
 
 **Children:** 
 **Amelia “Millie” Iron Cloud**, age 9 — outgoing, theatrical and already demonstrating her father's talent for impersonations.
 **Thomas William “Tommy” Iron Cloud**, age 6 — fascinated by animals and determined to become a veterinarian like his grandfather.
 
 **Paternal Grandfather — William Thomas Iron Cloud**
-Age: 82
-Nationality: Plains Nations Confederation
-Ancestry: Oglala Lakota
-Birthplace: Ȟe Sápa, Plains Nations Confederation
-Occupation: Retired horse breeder and bison rancher
+**Age:** 82
+**Nationality:** Plains Nations Confederation
+**Ancestry:** Oglala Lakota
+**Birthplace:** Ȟe Sápa, Plains Nations Confederation
+**Occupation:** Retired horse breeder and bison rancher
 
 William spent much of his professional life managing his family's ranch near the eastern foothills of Ȟe Sápa, specializing in horse breeding and the management of domesticated bison herds.
 
@@ -145,11 +145,11 @@ William possesses an extraordinarily dry sense of humor that has been inherited 
 Despite Koda's considerable professional success, William continues to consider his grandson's ability to repair a damaged fence considerably more useful than his ability to portray a military commander.
 
 **Paternal Grandmother — Eleanor Grace Iron Cloud (née Red Feather)**
-Age: 79
-Nationality: Plains Nations Confederation
-Ancestry: Oglala Lakota
-Birthplace: Plains Nations Confederation
-Occupation: Retired Lakota language and literature instructor
+**Age:** 79
+**Nationality:** Plains Nations Confederation
+**Ancestry:** Oglala Lakota
+**Birthplace:** Plains Nations Confederation
+**Occupation:** Retired Lakota language and literature instructor
 
 Eleanor dedicated more than four decades to teaching Lakota language, literature and oral storytelling traditions.
 
@@ -162,11 +162,11 @@ She remains particularly proud of her grandson's involvement in Indigenous-langu
 Eleanor maintains a close friendship with Koda's maternal grandmother, Fiona MacKenzie. The two share an enthusiasm for traditional music, elaborate family gatherings and exchanging embarrassing stories about their internationally celebrated grandson.
 
 **Maternal Grandfather — Benjamin Joseph White Elk**
-Age: 81
-Nationality: Plains Nations Confederation
-Ancestry: Northern Arapaho
-Birthplace: Wind River Valley, Plains Nations Confederation
-Occupation: Retired professor of comparative literature and cultural anthropology
+**Age:** 81
+**Nationality:** Plains Nations Confederation
+**Ancestry:** Northern Arapaho
+**Birthplace:** Wind River Valley, Plains Nations Confederation
+**Occupation:** Retired professor of comparative literature and cultural anthropology
 
 Benjamin dedicated much of his academic career to the study of oral histories, comparative mythology, traditional storytelling and the development of literary traditions among Indigenous civilizations throughout the world.
 

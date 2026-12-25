@@ -1,12 +1,12 @@
 ---
 document_id: ACT-55438-001
 title: Bella Luna
-classification:
+classification: Actor File
 homeworld: Earth-55438
-nation:
+nation: United States of America
 category: Actor Profile
 full_name: Bella Maria Luna
-iwi/lineage:
+iwi/lineage: Mexican, Filipino, Italian
 whānau/family:
 age: 29
 occupation:
@@ -25,7 +25,6 @@ compact_recognition:
 tier: 3
 status: Active
 ---
-
 # Bella Luna
 
 ## Overview
@@ -96,11 +95,11 @@ Several winners against her got into acting.
 
 # Pre-Nexus Career
 
-Age 13: First professional acting role in a children's fantasy television series.
-Age 16: First major supporting role in a theatrical fantasy production.
-Age 19: Breakthrough performance in The Silver Throne.
-Age 21: Established herself as a leading science fiction actress through Eclipse Protocol.
-Age 23: Earth-55438 joins the Nexus Earth Compact.
+**Age 13:** First professional acting role in a children's fantasy television series.
+**Age 16:** First major supporting role in a theatrical fantasy production.
+**Age 19:** Breakthrough performance in The Silver Throne.
+**Age 21:** Established herself as a leading science fiction actress through Eclipse Protocol.
+**Age 23:** Earth-55438 joins the Nexus Earth Compact.
 
 # Nexus Era
 
@@ -123,53 +122,53 @@ The discovery of worlds inhabited by individuals capable of manipulating the cla
 # Relationships & Family
 
 **Father — Gabriel Antonio Luna**
-Age: 56
-Ancestry: Mexican and Filipino
-Occupation: Aerospace engineer
-Birthplace: San Diego, California
+**Age:** 56
+**Ancestry:** Mexican and Filipino
+**Occupation:** Aerospace engineer
+**Birthplace:** San Diego, California
 
 Gabriel introduced Bella to astronomy, space exploration and science fiction at an early age. The two frequently spent evenings observing the night sky through his telescope and watching classic science fiction films.
 
 He remains one of her most enthusiastic supporters, although he has an unfortunate habit of pointing out scientific inaccuracies in her productions.
 
 **Mother — Alessandra Sofia Luna (née Moretti)**
-Age: 54
-Ancestry: Italian
-Occupation: Theatrical costume designer and former professional ballet dancer
-Birthplace: Florence, Tuscany, Italy
+**Age:** 54
+**Ancestry:** Italian
+**Occupation:** Theatrical costume designer and former professional ballet dancer
+**Birthplace:** Florence, Tuscany, Italy
 
 Alessandra immigrated to California during her early twenties to pursue opportunities in theatrical production. She introduced Bella to dance, theater, costume design and the performing arts.
 
 She remains actively involved in Bella's personal life and occasionally assists her in designing elaborate costumes for convention appearances.
 
 **Paternal Grandfather — Miguel Ángel Luna**
-Age: 81
-Ancestry: Mexican
-Birthplace: Guadalajara, Jalisco, Mexico
-Occupation: Retired civil engineer
+**Age:** 81
+**Ancestry:** Mexican
+**Birthplace:** Guadalajara, Jalisco, Mexico
+**Occupation:** Retired civil engineer
 
 An enthusiastic amateur historian who introduced Bella to Mesoamerican mythology, archaeology and the history of ancient civilizations.
 
 **Paternal Grandmother — Ligaya Santos Luna (née Reyes)**
-Age: 79
-Ancestry: Filipino
-Birthplace: Quezon City, Philippines
+**Age:** 79
+**Ancestry:** Filipino
+**Birthplace:** Quezon City, Philippines
 
 Occupation: Retired elementary school teacher
 A gifted storyteller who entertained Bella throughout her childhood with traditional Filipino folklore, supernatural legends and stories of mythical creatures. She also taught Bella conversational Tagalog and traditional Filipino cooking.
 
 **Maternal Grandfather — Lorenzo Vittorio Moretti**
-Age: 80
-Ancestry: Italian
-Birthplace: Florence, Tuscany, Italy
+**Age:** 80
+**Ancestry:** Italian
+**Birthplace:** Florence, Tuscany, Italy
 
 Occupation: Retired art restoration specialist
 Responsible for cultivating Bella's appreciation of classical art, Renaissance architecture and historical craftsmanship. Childhood visits to Florence frequently involved extended excursions through museums, historical residences and architectural landmarks.
 
 **Maternal Grandmother — Caterina Bianca Moretti (née Bianchi)**
-Age: 77
-Ancestry: Italian
-Birthplace: Siena, Tuscany, Italy
+**Age:** 77
+**Ancestry:** Italian
+**Birthplace:** Siena, Tuscany, Italy
 
 Occupation: Retired opera singer and vocal instructor
 Caterina provided Bella with her earliest formal vocal training and encouraged her to experiment with accents, vocal projection and characterization. Her instruction would later prove particularly valuable during Bella's transition into professional voice acting.
@@ -184,8 +183,6 @@ Caterina provided Bella with her earliest formal vocal training and encouraged h
 ---
 
 # Summit Concert
-
-
 
 Expected role: Guest presenter, celebrity host and fantasy and science fiction entertainment representative.
 

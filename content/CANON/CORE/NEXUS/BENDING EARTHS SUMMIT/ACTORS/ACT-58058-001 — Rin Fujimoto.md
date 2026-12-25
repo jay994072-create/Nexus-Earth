@@ -30,8 +30,17 @@ status: Active
 
 
 ---
+# Life
+
+
+---
 
 # Typical Acting Roles
+
+
+
+---
+# Notable Productions 
 
 
 
@@ -50,13 +59,13 @@ status: Active
 
 ---
 
-# Nexus Era
+# Relationships & Family 
 
 
 
 ---
 
-# Relationships
+# Nexus Era
 
 
 
@@ -73,4 +82,9 @@ Expected role:
 ---
 
 # Legacy
+
+
+---
+
+
 
