@@ -1,4 +1,4 @@
-After breaking off from the main group Officers Kuvira Beifong, Kuna Beifong, Padraig McCool, Charli Girty, Mako Chen, Matt Groninger, Luca Forsetti, Thomas Mahan, and BJ Honeycutt headed towards W-18.
+After breaking off from the main group Officers Kuvira Beifong, Kuna Beifong, Padraig McCool, Charli Girty, Hans Grubermann, Matt Groninger, Luca Forsetti, Thomas Mahan, and BJ Honeycutt headed towards W-18.
 
 Padraig was annoying the others... except for Kuna, who found him hilarious.
 
@@ -6,7 +6,7 @@ Her wife kept glancing over and pinching her nose.
 
 Padraig was gleaming.
 
-"Hub cream pie..they're goin ta loves  it... soon as we get em through tha scannehs."
+"Hub cream pie... they're goin ta love it... soon as we get em through tha scannehs."
 
 Officer Groninger pinched the bridge of his nose.
 
@@ -14,7 +14,7 @@ Kuvira groaned.
 
 "Can I stun him?"
 
-Mako snorted.
+Hans snorted.
 
 Padraig laughed.
 
@@ -26,7 +26,7 @@ Charli snickered.
 
 Padraig nodded while smiling innocently. 
 
-Mako thought for a moment.
+BJ thought for a moment.
 
 "You know... it would be fun... but it'd cause paperwork."
 
@@ -34,9 +34,9 @@ Kuvira sighed.
 
 "Damn..."
 
-Mako grinned.
+Hans grinned.
 
-"However... there's nothing saying you can't have Grenadier punch the shizz out of his arm later."
+"Hovefer... zere's nothink sayink sie kan't hafe Grenadier punkh zee shizz out of his arm later."
 
 Charli laughed madly.
 
@@ -50,7 +50,7 @@ The Security Checkpoint's officers were already in place.
 
 Kuvira and everyone else nodded at them. 
 
-Both Beifongs and Chen headed towards Gate Hall 3.
+Both Beifongs and Grubermann headed towards Gate Hall 3.
 
 They were on greeting duty for Earth-73169.
 
@@ -62,7 +62,7 @@ Charli and Padraig kept going to Gate Hall 6 with Officer Honeycutt.
 
 Earth-73161 was theirs with Diplomatic Liaisons Elena Markovic and Daniel Brooks.
 
-The Beifongs and Chen entered Gate Hall 3.
+The Beifongs and Grubermann entered Gate Hall 3.
 
 Diplomatic Liaisons Amina Hassan and Ingrid Dahl were already in position.
 
@@ -94,7 +94,7 @@ They seemed satisfied.
 
 They also weren't shocked.
 
-Which meant they'd read the briefing.
+Which meant they'd paid attention during the briefing.
 
 They did, however, seem to be suspicious.
 
@@ -108,7 +108,7 @@ Amina nodded.
 
 Ingrid nodded.
 
-"I'm Ingrid Dahl. With us are Officers Kuvira Beifong, Kuna Beifong, and Mako Chen. Welcome to Nexus."
+"I'm Ingrid Dahl. With us are Officers Kuvira Beifong, Kuna Beifong, and Hans Grubermann. Welcome to Nexus."
 
 Chief Beifong nodded and hummed.
 
@@ -196,11 +196,13 @@ The gate was still in operation. The rest of their delegation came through with 
 
 While their baggage was taken care of the rest of the delegation came over.
 
-Officer Chen nodded.
+Officer Grubermann nodded.
 
-"It kind of is a vault. If there happens to be an emergency or an accident the halls are designed to be secure sites or to take the force of the energy released."
+"IIt kint of is a fault. If zere happens to be an emergenky or an akkident zee halls are designet to be sekure sites or to take zee forke of zee energy releaset"
 
 Masters Ghazan, P'Li, and Ming-Hua looked at each other.
+
+The accent was difficult to follow.
 
 The Kyoshi all blinked.
 
@@ -286,7 +288,7 @@ Kuvira and Kuna looked at each other.
 
 Officer Chen smiled.
 
-"The actual numbers vary. They estimate approximately four thousand plus today... and that's just this Complex."
+"The actual numbers vary. They estimate approximately six thousand plus this morning... and that's just this Complex."
 
 Asami raised an eyebrow.
 
@@ -308,7 +310,7 @@ She smiled.
 
 Then started rattling off information.
 
-"This is just the Diplomatic Gate Complex. There is also the Gateway District with five hubs. Four of them are for gates with a combined capacity of 2,880 total. That last hub is for transportation with access to mag rail, ground, and air transport. The hubs themselves connect to the Transportation Hub.The last is the Freight District. There are three hubs there with a total of 1,728 gates. All together it forms the Central Gate Zone."
+"This is just the Diplomatic Gate Complex. There is also the Gateway District with five hubs. Four of them are for gates with a combined capacity of 2,880 total. That last hub is for transportation with access to mag-rail, ground, and air transport. The hubs themselves connect to the Transportation Hub.The last is the Freight District. There are three hubs there with a total of 1,728 gates. All together it forms the Central Gate Zone."
 
 Chief Sokka blinked.
 
@@ -336,7 +338,7 @@ Chief Sokka and Hiroshi looked at their people.
 
 Then Avatar Korra raised a hand.
 
-"I read the briefing file... and... just out of curiosity... how many people here will have counterparts?"
+"I read the briefing file they gave out, and attended the main briefing... just out of curiosity... how many people here will have counterparts?"
 
 Kuna nodded.
 

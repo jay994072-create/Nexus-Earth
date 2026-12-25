@@ -63,7 +63,7 @@ fieldsOrder: []
 version: "2.0"
 ---
 
-# {{Technology Name}}
+# Technology Name
 
 ## Core Identity
 

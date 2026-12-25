@@ -2,7 +2,7 @@ Outside the corridor it was even louder.
 
 A cacophony of hundreds of conversations.
 
-A sight of multitudes of people in the Plaza.
+A sight of multitudes of people in the Commons.
 
 Many were clustered in the area of the atrium.
 
@@ -149,6 +149,12 @@ She shivered and teared up slightly.
 She swallowed hard.
 
 "Or... or worse..."
+
+Yasuko Sato-73165 covered her mouth.
+
+"Oh spirits... I'm so glad they saved you from that nightmare!"
+
+Master P'li nodded her thanks and took a calming breath.
 
 
 

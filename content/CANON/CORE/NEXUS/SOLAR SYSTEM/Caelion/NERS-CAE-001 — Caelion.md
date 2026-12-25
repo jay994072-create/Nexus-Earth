@@ -16,7 +16,7 @@ tags:
   - caelion
 ---
 
-#  {{CAE-001 Caelion}}
+# Caelion
 
 
 # Overview

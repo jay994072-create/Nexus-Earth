@@ -15,18 +15,7 @@ tags:
   - asteros
   - planet
 ---
-
-#  {{AST-001 Asteros}}
-
-**Classification:** 
-
-**Parent System:** 
-
-**Parent Authority:** 
-
-**Canon Status:** CANON — LOCKED
-
----
+# AST-001 Asteros
 
 # Overview
 
@@ -138,9 +127,9 @@ Working alongside Caelion and Thalor, Asteros demonstrates that innovation, envi
 
 # Related Files
 
-- SYS-001 — Aurelios Star System]]
-- CAE-001 — Caelion
-- THA-001 — Thalor
+- [[SYS-001 — Aurelios Star System]]
+- [[NERS-CAE-001 — Caelion]]
+- [[NERS-THA-001 — Thalor]]
 
 ---
 

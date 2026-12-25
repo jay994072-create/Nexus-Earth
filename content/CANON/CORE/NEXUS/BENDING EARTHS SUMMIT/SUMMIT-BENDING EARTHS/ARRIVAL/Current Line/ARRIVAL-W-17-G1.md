@@ -24,7 +24,9 @@ She'd get to see her wife and kids again after the almost two days she'd been he
 
 One eye opened.
 
-The bedroom she was in was just one of the rooms in the quarters assigned to her family. It was located in one of the arcologies in the Diplomatic District. It remained dim, illuminated only by the distant glow of Unity City's skyline filtering through the mostly opaqued smart windows. Beyond them, thousands of lights sparkled across the other arcologies and transportation networks of the Compact's capital.This city never truly slept. It was busy throughout the whole 26-hour day.
+The bedroom she was in was just one of the rooms in the quarters assigned to her family. It was located in one of the arcologies in the Diplomatic District. It remained dim, illuminated only by the glow of Aurelios filtering through the mostly opaqued smart windows. 
+
+Beyond them, thousands of reflections sparkled across the other arcologies and transportation networks of the Compact's capital.This city never truly slept. It was busy throughout the whole 26-hour day.
 
 Korra reached for her datapad.
 
@@ -172,7 +174,7 @@ Officer Sato sighed.
 
 Even though Earth-73147 had been a member for nine intervals, the scale of this place still astounded her... and others.
 
-The massive structures that were arcologies, government buildings, and other places, were festooned with outdoor planting areas on the sides and tops. In between were waterfalls that ran into a multitude of canals.
+The large structures that were arcologies, government buildings, and other places, were festooned with outdoor planting areas on the sides and tops, along with isolated shelves for migratory flying species. Coming from the tops of the structures were waterfalls that dropped from terrace to terrace, and eventually into a multitude of canals.
 
 The canals appeared as glittering ribbons from their current altitude.
 
@@ -274,7 +276,7 @@ Laughter erupted.
 
 Chatter mostly went back to normal.
 
-The closer they drew to the Diplomatic Gate Complex  the more the mood changed. 
+The closer they drew to the Diplomatic Gate Complex area the more the mood changed. 
 
 More professional.
 
@@ -282,9 +284,11 @@ More game faced.
 
 Officers checked gear again.
 
-Both their own and each others. As if they were going into combat. 
+Both their own and each others, as if they were going into combat. 
 
-Which— against hundreds of thousands of people who were already eagerly raving to see their idols, could possibly happen.
+Except it would be against hundreds of thousands of people who were already eagerly raving to see their idols.
+
+The unfortunate thing is that it could happen.
 
 The sprawling complexes dominated the horizon.
 
@@ -340,11 +344,15 @@ Politicians.
 
 Celebrities.
 
+Teachers.
+
+High ranking military officers.
+
 Entire delegations crossing between worlds.
 
 South stared out the window.
 
-"If this goes smoothly, it'll be one of the most successful summits we've ever held."
+"If this goes smoothly, it'll be ranked among the most successful summits we've ever held."
 
 Sato nodded.
 
@@ -382,7 +390,7 @@ Officers Korra Sato, Jia Ren, and Korra South were on duty in W-17-G1 with Diplo
 
 Officers Tina Long, Michael Jones, and Aiko Cho were assigned to W-17-G5 with Diplomatic Liaisons Hana Kim, and Darius Okombe.
 
-Officers Hans Grubermann, Teanna Roanhorse, and Jenny Smith were on duty in W-17-G6 with Diplomatic Liaisons Fleur Poitier, and Priya Nair.
+Officers Mako Chen, Teanna Roanhorse, and Jenny Smith were on duty in W-17-G6 with Diplomatic Liaisons Fleur Poitier, and Priya Nair.
 
 They all headed towards W-17 while everyone else disappeared into W-18 and W-19.
 

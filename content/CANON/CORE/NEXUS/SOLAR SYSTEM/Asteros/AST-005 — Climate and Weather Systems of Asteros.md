@@ -1,4 +1,4 @@
-# AST-006
+
 # Climate and Weather Systems of Asteros
 
 **Classification:** Planetary Climate Record
@@ -364,6 +364,6 @@ The result is a world where mountain landscapes, thriving ecosystems, and advanc
 
 ---
 
-**End of Record — AST-006**
+**End of Record — AST-005**
 
 **Canon Status:** CANON — LOCKED

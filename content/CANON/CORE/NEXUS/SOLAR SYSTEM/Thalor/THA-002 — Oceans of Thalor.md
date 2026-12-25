@@ -1,4 +1,4 @@
-# THA-003
+# THA-002
 # Oceans of Thalor
 
 **Classification:** Planetary Oceanography Record
@@ -305,14 +305,14 @@ These principles have allowed Thalor's oceans to remain among the healthiest and
 # Related Files
 
 - SYS-001 — Aurelios Star System
-- THA-001 — Thalor
-- THA-002 — Continents of Thalor
-- THA-004 — Major Cities of Thalor
-- THA-005 — Wildlife and Marine Ecosystems
-- THA-006 — Climate and Weather Systems
+- NERS-THA-001 — Thalor
+- THA-001 — Continents of Thalor
+- THA-003 — Major Cities of Thalor
+- THA-004 — Wildlife and Marine Ecosystems
+- THA-005 — Climate and Weather Systems
 
 ---
 
-**End of Record — THA-003**
+**End of Record — THA-002**
 
 **Canon Status:** CANON — LOCKED

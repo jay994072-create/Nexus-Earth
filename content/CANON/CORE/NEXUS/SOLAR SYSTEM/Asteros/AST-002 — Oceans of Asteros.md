@@ -1,4 +1,4 @@
-# AST-003
+
 # Oceans of Asteros
 
 **Classification:** Planetary Oceanography Record
@@ -313,14 +313,14 @@ This balanced approach has allowed the oceans of Asteros to remain healthy while
 # Related Files
 
 - SYS-001 — Aurelios Star System
-- AST-001 — Asteros
-- AST-002 — Continents of Asteros
-- AST-004 — Major Cities of Asteros
-- AST-005 — Wildlife and Ecosystems of Asteros
-- AST-006 — Climate and Weather Systems of Asteros
+- NERS-AST-001 — Asteros
+- AST-001 — Continents of Asteros
+- AST-003 — Major Cities of Asteros
+- AST-004 — Wildlife and Ecosystems of Asteros
+- AST-005 — Climate and Weather Systems of Asteros
 
 ---
 
-**End of Record — AST-003**
+**End of Record — AST-002**
 
 **Canon Status:** CANON — LOCKED

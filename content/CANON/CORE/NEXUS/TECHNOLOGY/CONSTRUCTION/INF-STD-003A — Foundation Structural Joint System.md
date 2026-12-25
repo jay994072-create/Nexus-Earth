@@ -200,9 +200,9 @@ The upper surface incorporates a large-scale Molecular Welding Docking Collar sp
 
 Typical dimensions:
 
-- Flared foundation diameter: **15 meters**
+- Flared foundation diameter: **12 meters**
 - Primary core diameter: **10 meters**
-- Bedrock socket diameter: **12 meters**
+- Bedrock socket diameter: **15 meters**
 
 Heavy gravitic construction vehicles position the first 40-meter structural core segment with sub-millimeter accuracy before activation of the Molecular Welding Collar.
 

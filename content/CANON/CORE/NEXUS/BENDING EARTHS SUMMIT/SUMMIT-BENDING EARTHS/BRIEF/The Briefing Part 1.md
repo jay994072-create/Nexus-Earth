@@ -1,5 +1,4 @@
 
-
 Officer Korra South of the Republic City Police Department, Republic City, United Republic, Earth-73160, glanced around the large conference hall curiously.
 
 The hall occupied the first level of the Council Spire, located at the heart of Unity, the capital city of the Nexus Earth Compact.

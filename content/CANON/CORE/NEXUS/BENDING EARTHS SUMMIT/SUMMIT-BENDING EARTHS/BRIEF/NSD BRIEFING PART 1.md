@@ -192,7 +192,7 @@ Korra shrugged.
 
 She snorted.
 
-"Didn't get to talk with her much though. We were mostly busy arguing with Korra Brant-Tungilik about what constitutes a legal outdoor activity, and what counts as causing problems. Officer Sato was on a ride along and was awesome enough to vocalize her opinion on the matter. As a matter of fact we've kept in touch since then."
+"Didn't get to talk with her though. I was busy arguing with Korra Brant-Tungilik about what constitutes a legal outdoor activity, and what counts as causing problems. Officer Sato was on a ride along and never got to jump in, which is too bad because I bet she's cool."
 
 Jia winced.
 

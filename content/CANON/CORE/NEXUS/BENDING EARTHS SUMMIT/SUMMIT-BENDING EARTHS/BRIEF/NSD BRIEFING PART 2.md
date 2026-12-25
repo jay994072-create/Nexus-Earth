@@ -12,7 +12,7 @@ Both were listening with varying degrees of confusion.
 
 Sato only half-heard the conversation.
 
-Her attention was partially on Officer South who was finally on her way over to talk.
+Her attention was partially on the Korra she'd seen who was finally on her way over to talk.
 
 Officer Sato mused quietly.
 
@@ -30,9 +30,9 @@ Actual Korras.
 
 Living entirely different lives on entirely different Earths.
 
-She had met four of them so far.
+She had met two of them so far.
 
-The first two were during the informal greeting banquet when her Earth had come for a Summit with Earth-73313, and Earth-73235.
+It was during the informal greeting banquet when her Earth had come for a Summit with Earth-73313, and Earth-73235.
 
 They had had been Korra of the Southern Water Tribe from Earth-73313, and Korra of the Southern Water Tribe from Earth-73235.
 
@@ -40,13 +40,13 @@ Meeting other Korras had been strange enough.
 
 Meeting ones who looked enough like family while living completely different lives had been stranger.
 
-The third had been Officer Korra South, and the fourth had been, unfortunately, Korra Brant-Tungilik.
+She had seen two more but had not had to chance to talk. Mostly due to the fact they'd been arguing very loudly.
 
-That encounter had been... interesting... yet very exasperating.
+She'd heard them, from a good ways outside the perimeter at the incident she'd been on a ride along to.
 
 Roughly a year earlier, before the governments of Earth-73147 conducted the Multiverse Disclosure, Korra Sato would have considered the existence of alternate versions of herself impossible.
 
-Now she was in a place where she had met four others.
+Now she was in a place where she had met two, and seen two others.
 
 Different worlds.
 
@@ -80,7 +80,25 @@ Officer South shrugged.
 
 Officer Sato grinned.
 
-"Nice to see you in person again. I'm very glad you made it through that mess without any damage."
+"I finally get to meet the infamous Officer South."
+
+Officer South laughed.
+
+"Probably would have met you at the tree climbing incident but I was inconviently detained while dealing with that yammer."
+
+Officer South nodded.
+
+"Understandable, I was warned by Officer Nia Jackson when I was on that ride along about her. Korra Brant-Tungilik? Right?"
+
+Mako Chen snorted.
+
+"The menace from my nightmares..."
+
+Officer South almost cracked up, but let out a choked cough instead.
+
+Officer Sato grinned, then sobered.
+
+So, we heard about the incident on our Earth. Sorry about what went down. How bad was it actually?"
 
 Officer South nodded.
 
@@ -88,7 +106,7 @@ Officer South nodded.
 
 Officer Sato scratched her chin thoughtfully.
 
-"True. They weren't really terrorists by what we heard on our end. Just very misguided with altruistic intentions."
+"True.They weren't really terrorists by what we heard on our end. Just very misguided with altruistic intentions."
 
 All three officers from Earth-73160 looked at each other and nodded.
 
@@ -114,21 +132,23 @@ Officer Chen raised an eyebrow.
 
 Officer Kuvira Beifong took a short bow.
 
-"I'm glad you see my wisdom. It has been carefully cultivated over my long life and forged in the critique from my parents, my peers, my wife, and lastly our daughter who... scarily enough makes many sensible comments and observations on a daily basis."
+"I'm glad you see my wisdom. It has been carefully cultivated over my long life, and forged in the critique from my parents, my peers, my wife, and lastly our daughter who... scarily enough makes many sensible comments and observations on a daily basis."
 
 Officer Kuna Beifong laughed and kissed her wife on the cheek.
 
-Officer Sato grinned.
+Officer Sato snickered.
 
-Officer South smiled before asking Officer Sato "How are your wife and daughters doing?"
+Officer South smiled before asking Officer Sato "Married? Children?"
 
 Officer Sato beamed widely.
 
-"Thank you so much for asking! They're doing absolutely great, and very eager to be arriving tomorrow. 
+"Well... as you can guess I'm married to the Asami Sato from our Earth, and we have two daughters. Twins to be exact."
+
+Officer South grinned and said "Awesome! I hope I get to meet them."
 
 Officer Sato bit her lip lightly and nodded at the Beifong couple.
 
-"Their daughter and me and my wife's girls can't wait to see Eternity and Tempest Pulse in person."
+"They're coming tomorrow. Their daughter, and me and my wife's girls can't wait to see Eternity and Tempest Pulse in person."
 
 Officer South laughed.
 
@@ -150,9 +170,9 @@ She sighed.
 
 Officer Sato winced.
 
-"Well, one good thing... if we're lucky we may avoid Brant-Tungilik this time."
+"Well, one good thing... if we're lucky we may avoid Brant-Tungilik."
 
-Officer South groaned unhappily.
+Officer Chen groaned unhappily.
 
 Officer McCool began laughing madly.
 
@@ -162,8 +182,29 @@ Officer Girty shook her head.
 
 Officer Chen sighed and pinched the bridge of his nose.
 
-Officer Sato covered her face let out a pained "Noooooo... "
+Officer South covered her face let out a pained "Fek..."
 
+Officer Girty laughed "Hey, there is some good news... you get to see my cuz again."
+
+Officer Kuvira Beifong raised her right eyebrow.
+
+"You're P'li "Grenadier" Girty-Li's cousin? Right?"
+
+Officer Girty snorted.
+
+"Guilty as charged. Want some Grenadier and Team Warrior swag too?"
+
+Officer Kuna almost jumped for joy.
+
+"Fek yeah!"
+
+Charli grinned.
+
+"I'll hook it up!"
+
+Kuna beamed.
+
+"Awesome!"
 
 
 

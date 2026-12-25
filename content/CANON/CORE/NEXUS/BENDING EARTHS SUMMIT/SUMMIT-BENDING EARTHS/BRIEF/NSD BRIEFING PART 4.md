@@ -28,7 +28,7 @@ Mako pointed down at his feet.
 
 Padraig wiped tears from his eyes.
 
-"Yah should've saw Tomahawk aftehwahd."
+"Yah should've saw her aftehwahd."
 
 South snorted.
 
@@ -116,11 +116,11 @@ Charli continued.
 
 "The rest gets complicated."
 
-"Greenland Inuit."
+"Kaalaliit."
 
-"Canadian Inuit."
+"Markland Innu."
 
-"Danish."
+"Norse."
 
 Kuna blinked.
 
@@ -136,11 +136,11 @@ South folded her arms.
 
 Mako glanced at her.
 
-"You mean Tomahawk?"
+"You mean ?"
 
 South nodded.
 
-"Mohawk heritage. Even if it isn't from one of her language groups."
+"Mohawk heritage. ."
 
 Charli shrugged.
 
@@ -160,7 +160,7 @@ Padraig grinned.
 
 South groaned.
 
-"I have problems deciding which version of her is worse. Drunken Tomahawk or sober Tomahawk."
+"I have problems deciding which version of her is worse. Drunken  or sober ."
 
 Padraig considered the question carefully.
 

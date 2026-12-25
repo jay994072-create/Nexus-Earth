@@ -15,7 +15,7 @@ status: Active
 canon_status: Canon
 record_status: Active
 population: 50,000,000+
-area:
+area: 11,309.73 square kilometers
 elevation:
 coordinates:
 established:
@@ -31,7 +31,7 @@ created:
 updated:
 ---
 
-# {{Unity City}}
+# Unity City
 
 ## Core Identity
 
@@ -145,8 +145,8 @@ Unity City hosts a constantly shifting population consisting of:
 
 Population estimates vary due to constant gate traffic but generally range between:
 
-12-15 million long term residents,
-with almost a billion of visitors annually.
+15-20 million long term residents,
+with over a billion or more visitors annually.
 
 
 ---

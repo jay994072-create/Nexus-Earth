@@ -1,4 +1,4 @@
-# THA-002
+# THA-001
 # Continents of Thalor
 
 **Classification:** Planetary Geography Record
@@ -250,6 +250,6 @@ Together they create a world whose identity is inseparable from the sea.
 
 ---
 
-**End of Record — THA-002**
+**End of Record — THA-001**
 
 **Canon Status:** CANON — LOCKED

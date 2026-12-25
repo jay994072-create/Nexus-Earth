@@ -195,8 +195,8 @@ The primary structural core is supported by a flared foundation base permanently
 Typical dimensions include:
 
 - Primary Core Diameter: **10 meters**
-- Flared Foundation Diameter: **15 meters**
-- Bedrock Socket Diameter: **12 meters**
+- Flared Foundation Diameter: **12 meters**
+- Bedrock Socket Diameter: **15 meters**
 - Bedrock Socket Depth: **20–30 meters**
 
 The flared foundation distributes compressive loads over a much larger bearing surface while providing the structural interface for the deep anchoring system.

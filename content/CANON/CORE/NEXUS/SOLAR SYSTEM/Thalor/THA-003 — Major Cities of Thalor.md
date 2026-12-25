@@ -1,4 +1,4 @@
-# THA-004
+# THA-003
 # Major Cities of Thalor
 
 **Classification:** Planetary Civilization Record
@@ -280,6 +280,6 @@ Together, the two planets maintain one of the most integrated interplanetary rel
 
 ---
 
-**End of Record — THA-004**
+**End of Record — THA-003**
 
 **Canon Status:** CANON — LOCKED

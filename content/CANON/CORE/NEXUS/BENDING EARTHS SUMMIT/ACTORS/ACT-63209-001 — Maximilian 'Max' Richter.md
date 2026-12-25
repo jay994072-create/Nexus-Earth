@@ -1,8 +1,8 @@
 ---
-document_id: ACT-
-title:
-classification:
-homeworld: Earth-
+document_id: ACT-63209-001
+title: Maximilian 'Max' Richter
+classification: Actor File
+homeworld: Earth-63209
 nation:
 category: Actor Profile
 full_name:
@@ -23,8 +23,7 @@ compact_recognition:
 tier: 3
 status: Active
 ---
-
-# 
+# Maximilian 'Max' Richter
 
 ## Overview
 
@@ -87,5 +86,8 @@ Expected role:
 
 ---
 
+**End of Record:** ACT-61089-001
+
+**Canon Status:** CANON — LOCKED
 
 

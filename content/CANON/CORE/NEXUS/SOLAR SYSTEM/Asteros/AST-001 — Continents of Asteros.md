@@ -1,15 +1,12 @@
-# AST-002
-# Continents of Asteros
-
-**Classification:** Planetary Geography Record
-
-**Parent World:** Asteros
-
-**Parent Authority:** Compact Science Directorate
-
-**Canon Status:** CANON — LOCKED
-
 ---
+geographic_file_id: AST-001
+title: Continents of Asteros
+classification: Planetary Geography Record
+parent_world: Asteros
+parent_authority: Compact Science Directorate
+canon_status: CANON — LOCKED
+---
+# Continents of Asteros
 
 # Overview
 
@@ -234,15 +231,16 @@ The result is a world where advanced technology, breathtaking landscapes, and su
 
 # Related Files
 
-- SYS-001 — Aurelios Star System
-- AST-001 — Asteros
-- AST-003 — Oceans of Asteros
-- AST-004 — Major Cities of Asteros
-- AST-005 — Wildlife and Ecosystems of Asteros
-- AST-006 — Climate and Weather Systems of Asteros
+- [[SYS-001 — Aurelios Star System]]
+- [[NERS-AST-001 — Asteros]]
+- [[AST-002 — Oceans of Asteros]]
+- [[AST-003 — Major Cities of Asteros]]
+- [[AST-004 — Wildlife and Ecosystems of Asteros]]
+- [[AST-005 — Climate and Weather Systems of Asteros]]
+- [[AST-006 — Geology and Tectonic Structure of Asteros]]
 
 ---
 
-**End of Record — AST-002**
+**End of Record — AST-001**
 
 **Canon Status:** CANON — LOCKED

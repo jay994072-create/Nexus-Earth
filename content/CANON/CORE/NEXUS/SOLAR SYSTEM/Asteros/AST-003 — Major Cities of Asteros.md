@@ -1,4 +1,4 @@
-# AST-004
+
 # Major Cities of Asteros
 
 **Classification:** Planetary Civilization Record
@@ -306,7 +306,7 @@ Rather than separating civilization from nature, Asteros has spent centuries dem
 # Related Files
 
 - SYS-001 — Aurelios Star System
-- AST-001 — Asteros
+- NERS-AST-001 — Asteros
 - AST-002 — Continents of Asteros
 - AST-003 — Oceans of Asteros
 - AST-005 — Wildlife and Ecosystems of Asteros
@@ -314,6 +314,6 @@ Rather than separating civilization from nature, Asteros has spent centuries dem
 
 ---
 
-**End of Record — AST-004**
+**End of Record — AST-003**
 
 **Canon Status:** CANON — LOCKED

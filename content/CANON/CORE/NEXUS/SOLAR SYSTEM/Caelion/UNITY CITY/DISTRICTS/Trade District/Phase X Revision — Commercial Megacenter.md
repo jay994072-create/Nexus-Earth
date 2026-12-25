@@ -116,7 +116,7 @@ No row is selected as a design. The model assumes uniformly distributed floor ar
 
 Face-on projected area is 10.08 km². The Phase V density curve, a trial drag coefficient of 1.2 and uniform 70 m/s give about 54.94 GN direct shear. Wind through open sides, pressure on internal façades, local truss buckling and uneven soil movement are unresolved. Small global displacement cannot demonstrate safe local behavior.
 
-Use [[CAE-007 — Geology and Tectonic Structure of Caelion]] for the Trade District’s 20–65 m rockhead and possible 60–130 m buried channels. Retain the Phase VII foundation interface questions. Establish separable foundation sectors and staged construction joints before locking transport trenches. Preserve passive support during loss of MGS power. The next useful deliverable is a Tier 1 plan locating park boundaries, columns, passenger hubs and freight routes together.
+Use [[CAE-006 — Geology and Tectonic Structure of Caelion]] for the Trade District’s 20–65 m rockhead and possible 60–130 m buried channels. Retain the Phase VII foundation interface questions. Establish separable foundation sectors and staged construction joints before locking transport trenches. Preserve passive support during loss of MGS power. The next useful deliverable is a Tier 1 plan locating park boundaries, columns, passenger hubs and freight routes together.
 
 ## Calculation appendix
 

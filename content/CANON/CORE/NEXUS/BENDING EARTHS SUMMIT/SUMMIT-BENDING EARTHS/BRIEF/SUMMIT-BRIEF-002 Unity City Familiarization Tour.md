@@ -8,17 +8,9 @@ canon_status: LOCKED
 tier: 3
 status: Active Historical Record
 ---
+# Unity City Familiarization Tour
 
-
----
-
-title: Unity City Familiarization Tour
-designation: SUMMIT-BRIEF-002
-classification: Orientation Program
-parent_event: COMP-SUMMIT-001
-status: Archived
-
-Overview
+## Overview
 
 Following the Orientation Briefing, delegations participated in a guided tour of Unity City.
 
@@ -26,9 +18,9 @@ For many attendees, this was their first direct exposure to large-scale Compact 
 
 ---
 
-Tour Stops
+# Tour Stops
 
-Gateway District
+## Gateway District
 
 Delegates observed:
 
@@ -38,9 +30,9 @@ Delegates observed:
 
 ---
 
-Diplomatic District
+## Diplomatic District
 
-Included:
+**Included:**
 
 - Council Chamber
 - Administrative offices
@@ -51,9 +43,9 @@ Included:
 
 ---
 
-Research District
+## Research District
 
-Included:
+**Included:**
 
 - Research centers
 - Educational institutions
@@ -61,9 +53,9 @@ Included:
 
 ---
 
-Trade District
+## Trade District
 
-Observed:
+**Observed:**
 
 - Commercial arcologies
 - Transportation systems
@@ -71,7 +63,7 @@ Observed:
 
 ---
 
-Crimson Quarter
+## Crimson Quarter
 
 Adult delegates received information regarding the district's legal status, security measures, and regulatory framework.
 
@@ -79,12 +71,12 @@ The briefing generated considerable curiosity among several delegations.
 
 ---
 
-Public Reaction
+# Public Reaction
 
 The Tour consistently ranked among the most memorable Summit experiences.
 
 ---
 
-Legacy
+# Legacy
 
 Many future diplomatic and commercial initiatives began with relationships established during the Tour.

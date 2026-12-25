@@ -46,7 +46,7 @@ Mercer was thinking hard.
 
 W-17 had most of the new worlds delegations. It would be a great stain on the Compact's security, and the Compact itself if those clowns messed it up.
 
- They entered G6 and walked to their position.
+They entered G6 and walked to their position.
 
 While doing so Mercer liked what he saw.
 
@@ -360,7 +360,7 @@ Chief Tonraq laughed.
 
 Officer Dobbs cleared his throat.
 
-"Absolutely. It would be inefficient... and unfortunately there is no way to successfully transfer it as a data file due to system compatibility between Earths."
+"Absolutely. It would be inefficient... and unfortunately there is no way to successfully transfer it as a data file due to system compatibility between newer Earths."
 
 Chief Tonraq nodded.
 
@@ -690,7 +690,7 @@ She hoped to shock them.
 
 At least a little.
 
-"The actual developed portion is circular, and is around 120-kilometers in diameter."
+"The actual developed portion is circular, and is around 120-kilometers in diameter. It covers 11,310"
 
 The delegation members blinked.
 

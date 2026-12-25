@@ -1,4 +1,4 @@
-# AST-005
+
 # Wildlife and Ecosystems of Asteros
 
 **Classification:** Planetary Biosphere Record
@@ -381,6 +381,6 @@ These principles have allowed Asteros to become a model for environmentally resp
 
 ---
 
-**End of Record — AST-005**
+**End of Record — AST-004**
 
 **Canon Status:** CANON — LOCKED

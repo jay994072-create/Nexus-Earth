@@ -248,11 +248,11 @@ Korra Arnook glanced in the officers' direction slightly.
 
 Officer Girty snorted.
 
-"The band Stone and Sky came rushing out of Gate Hall 2. Then Officer Sato told everyone to hold still and they wouldn't be attacked."
+"Some youngling Kareshi came rushing out of Gate Hall 2. Then Officer Sato told everyone to hold still and they wouldn't be attacked."
 
 Officer Kuna Beifong was near tears.
 
-"Master Jin... Master Jinora of Earth-73163 ruined it though... she ended up telling everyone they were Kareshi... they... oh... comedy gold... Bolin and King Wu of Earth-73163 were practically crying in fear."
+"Master Jin... Master Jinora, and her sis Ikki of Earth-73163 ruined it though... she ended up telling everyone they were Kareshi... they... oh... comedy gold... Bolin and King Wu of Earth-73163 were practically crying in fear."
 
 A lot of the people from the other groups waiting to go through were laughing. 
 
@@ -262,9 +262,9 @@ Avatar Korra blinked.
 
 "Kareshi!? You mean the non-human species are real!?"
 
-Officer Mako Chen nodded.
+Officer Hans Grubermann nodded.
 
-"Of course they're real. Why would we make up a fake civilization!?"
+"Of kourse zey're real. Vhy voult ve make up a fake kifilization?"
 
 Korra-73165 looked astonished.
 
@@ -273,7 +273,6 @@ Korra-73165 looked astonished.
 Officer Honeycutt raised his right eyebrow.
 
 "Well... yeah... they're evolved from several species that went extinct or evolved differently on human Earths."
-
 
 The lead officer looked around.
 
@@ -363,8 +362,7 @@ An anomalous energy reading that was either a lifeform or just an abnormal energ
 
 One lady looked at them thoughtfully.
 
-"Does that mean you both have a... what was
- she called again...?"
+"Does that mean you both have a... what was she called again...?"
  
   She thought for a moment.
   
@@ -432,7 +430,7 @@ Officer Kuna Beifong nodded.
 
 Officer Kuvira Beifong groaned.
 
-"I know hon. It's not even that good of a dessert, plus—it isn't a pie."
+"I know hon. It's not even that good of a dessert, plus, it isn't a pie."
 
 Officer Kuna Beifong nodded emphatically.
 
@@ -448,7 +446,7 @@ Officer Kuvira Beifong did a little head bob to say no or maybe.
 
 Then she nodded her head slowly.
 
-"Yes— which is why our breakfast this morning was pure torture."
+"Yes... which is why our breakfast this morning was pure torture."
 
 Officer Kuna snorted.
 

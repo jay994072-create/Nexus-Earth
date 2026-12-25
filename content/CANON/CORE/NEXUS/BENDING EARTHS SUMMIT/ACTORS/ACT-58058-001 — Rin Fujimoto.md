@@ -1,8 +1,8 @@
 ---
-document_id: ACT-
-title:
-classification:
-homeworld: Earth-
+document_id: ACT-58058-001
+title: Rin Fujimoto
+classification: Actor File
+homeworld: Earth-58058
 nation:
 category: Actor Profile
 full_name:
@@ -86,5 +86,8 @@ Expected role:
 
 ---
 
+**End of Record:** ACT-61089-001
+
+**Canon Status:** CANON — LOCKED
 
 

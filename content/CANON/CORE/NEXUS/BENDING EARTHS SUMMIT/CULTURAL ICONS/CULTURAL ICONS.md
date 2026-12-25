@@ -9,4 +9,4 @@ Cultural Icons/Ambassadors.
 • Henrik Mikayel (Earth-66279): Acclaimed culinary arts specialist and critic
 • Cường Phong (Earth-64312): Martial philosopher, also a well known kinetic sculptor 
 • Yelena Voronova (Earth-54276): Inter-world accredited avant-garde fashion designer
-• Kenji Sugihara (Earth-6839): Inter-world famous visionary anime director
+• Kenji Sugihara (Earth-68391): Inter-world famous visionary anime director
