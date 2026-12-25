@@ -1,5 +1,5 @@
 ---
-document_id: HIST-011
+document_id: HIST-009
 document_title: Rogue Node Monitoring Program
 classification: Level 1 — Restricted Operational Record
 canon_status: CANON — LOCKED
@@ -18,7 +18,7 @@ tags:
 
 The Rogue Node Monitoring Program (RNMP) is an ongoing Compact initiative established to track, analyze, and contain isolated non-compliant regions of the Gate Network classified as Rogue Nodes.
 
-The program was initiated following the First Rogue Earth Incident (HIST-010).
+The program was initiated following the First Rogue Earth Incident (HIST-008).
 
 It operates to:
 
@@ -239,7 +239,7 @@ The RNMP cannot:
 
 ## 8 — Strategic Role
 
-The RNMP ensures that rogue regions do not become:
+The RNMP ensures that rogue Earths do not become:
 
 - Unmonitored threats  
 - Sources of instability  
@@ -273,5 +273,6 @@ It ensures continuous awareness and containment of potential threats originating
 
 ---
 
-**End of Record — HIST-011**  
+**End of Record — HIST-009**
+
 **Canon Status:** CANON — LOCKED

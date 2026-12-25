@@ -1,5 +1,5 @@
 ---
-ners_id: AST-001
+ners_id: NERS-AST-001
 world_name: Asteros
 "parent_system:": Aurelios Star System
 classification: Habitable Planet Record

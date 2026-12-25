@@ -2,15 +2,16 @@
 technology_id: TECH-SEC-002
 type: Technology
 technology_name: Nexus Tracker Bracelets
-alternate_names: []
+alternate_names:
+  - Leash
 earth: Nexus Earth
 world: Compact Worlds
 era: NSC
 excludes:
-"technology_family:":
-technology_type:
+technology_family:
+technology_type: Regulation Equipment
 parent_technology:
-"system_component:":
+system_component:
 technology_origin:
 technology_classification:
 technology_readiness_levels:
@@ -18,9 +19,9 @@ technology_security_classification:
 technology_safety_classification:
 technology_lifecycle:
 technology_maintenance_rating:
-manufacturer: TBD
+manufacturer: Nexus Earth Compact
 operator:
-status:
+status: Active
 canon_status: Canon
 record_status: Active
 introduced:
@@ -47,6 +48,10 @@ operators: []
 appears_in: []
 tags:
   - technology
+  - tracking
+  - personal
+  - regulation
+  - law
 created:
 updated:
 limit: 20
@@ -62,7 +67,7 @@ fieldsOrder: []
 version: "2.0"
 ---
 
-# {{Nexus Tracker Bracelets}}
+# Nexus Tracker Bracelets
 
 ## Core Identity
 
@@ -73,11 +78,11 @@ version: "2.0"
 | **Alternate Names**  | NTBs                       |
 | **Earth / World**    | Nexus Earth/Compact Worlds |
 | **Era**              | NSC                        |
-| **Technology Type**  |                            |
+| **Technology Type**  | Regulation Equipment       |
 | **Classification**   |                            |
-| **Manufacturer**     |                            |
-| **Primary Operator** |                            |
-| **Status**           |                            |
+| **Manufacturer**     | Nexus Earth Compact        |
+| **Primary Operator** | Nexus Earth Compact        |
+| **Status**           | Active                     |
 
 ---
 

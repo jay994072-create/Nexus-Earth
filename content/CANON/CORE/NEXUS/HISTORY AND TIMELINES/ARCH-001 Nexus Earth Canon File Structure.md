@@ -25,42 +25,39 @@ This index defines the structure of the archive and provides navigation across a
 
 2 — Primary Archive Branches
 
-Governance (GOV)
+Governance (CHR/GOV/ORG/OF/DOC/LAW)
 
 Records relating to political authority, law, and administrative structure.
 
 Files:
 
-• [[CHR-001 Compact Charter]]
+• [[CHR-001 — Compact Charter]]
 • [[GOV-001 — The Compact Council]]
-• [[GOV-003 Speaker of the Compact Council]]
-• [[GOV-004 Councilors of the Compact]]
-• [[GOV-005 Diplomatic Immunity]]
-• [[GOV-006 Compact Council Voting Protocols]]
-• [[GOV-007 Compact Council Committees]]
-• [[GOV-008 Executive Coordination Authority]]
+• [[OF-001 Speaker of the Compact Council]]
+• [[OF-002 Councilor of the Compact]]
+• [[DOC-001 — Diplomatic Immunity and Protections]]
+• [[DOC-002 — Compact Council Voting Protocols]]
+• [[DOC-003 — Inter-Agency Command Structure]]
+• [[GOV-007 — Compact Tribunal]]
 
 
 ---
 
 Security (SEC)
 
-Records relating to enforcement, defense, and operational security.
+Records relating to security procedures
 
 Files:
 
-• [[ORG-002 — Nexus Security Directorate]]
 
 
 ---
 
-Infrastructure (COMP)
+Infrastructure (INF)
 
 Records relating to physical and structural systems of the Compact.
 
-Files:
-
-• [[NEX Council Chamber]]
+[[INF-NET-001 Compact Transit Network]]
 
 
 ---
@@ -73,19 +70,19 @@ Files:
 
 • [[HIST-000 First Interdimensional Contact]]
 • [[HIST-001 First Window Event and Initial Caelion Identification]]
-• [[HIST-002
-• [[HIST-006 — (Established Historical Record)]]
+• [[HIST-T01 Founding Era Timeline]]
+• [[HIST-001 First Window Event and Initial Caelion Identification]]
 
 
 ---
 
-Planetary Records (CAE)
+Planetary Records (NERS)
 
 Documentation of habitable worlds and member Earths.
 
 Files:
 
-• [[CAE-001 — Caelion]]
+• [[NERS-CAE-001 — Caelion]]
 
 
 ---
@@ -96,7 +93,7 @@ Records of major cities, hubs, and operational centers.
 
 Files:
 
-• [[Old Unity City]]
+• [[LOC-CAE-001 Unity City]]
 
 
 ---
@@ -122,11 +119,15 @@ The archive reflects the operational structure of the Compact:
 System	Role
 
 GOV	Law, governance, and authority
-SEC	Enforcement and security
-COMP	Infrastructure and physical systems
+LAW	Enforcement
+SEC- Security procedures
+INF	Infrastructure and physical systems
 HIST	Recorded timeline of events
-CAE	Planetary documentation
-UC	Key locations
+AST/CAE/THA	Planetary documentation
+SYS Solar System documentation
+LOC Key locations
+UC Unity City locations
+
 
 
 Each branch operates independently but remains interconnected through cross-references.
@@ -161,10 +162,10 @@ Canon Summary
 
 Related Files
 
-[[GOV-001 — Compact Charter]]
-[[SEC-001 — Nexus Security Directorate]]
-[[COMP-001 — Council Chamber]]
-[[Old Unity City]]
+[[CHR-001 — Compact Charter]]
+[[ORG-002 — Nexus Security Directorate]]
+[[UC-DIS-002A Council Chamber]]
+[[LOC-CAE-001 Unity City]]
 
 
 ---

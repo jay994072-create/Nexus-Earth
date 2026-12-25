@@ -1,5 +1,5 @@
 ---
-ners_id: CAE-001
+ners_id: NERS-CAE-001
 world_name: Caelion
 "parent_system:": Aurelios Star System
 classification: Habitable Planet Record
@@ -139,8 +139,8 @@ Today Caelion functions as the political, scientific, and economic center of int
 # Related Files
 
 - [[SYS-001 — Aurelios Star System]]
-- [[CAE-001 — Caelion]]
-- [[THA-001 — Thalor]]
+- [[NERS-CAE-001 — Caelion]]
+- [[NERS-THA-001 — Thalor]]
 
 ---
 

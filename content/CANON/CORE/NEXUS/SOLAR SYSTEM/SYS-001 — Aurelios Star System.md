@@ -226,9 +226,9 @@ Together they form one of the most advanced, prosperous, and environmentally sus
 
 # Related Files
 
-[[AST-001 — Asteros]]
+[[NERS-AST-001 — Asteros]]
 [[Caelion]]
-[[THA-001 — Thalor]]
+[[NERS-THA-001 — Thalor]]
 [[Old Unity City]]
 
 ---
