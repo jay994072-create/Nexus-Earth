@@ -74,7 +74,7 @@ Expected role:
 
 ---
 
-**End of Record:** ICON-
+**End of Record:** ICON-61753-001
 
 **Canon Status:** CANON — LOCKED
 
