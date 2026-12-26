@@ -101,7 +101,7 @@ Typical configuration:
 - Core diameter: **10 meters**
 - Bedrock socket diameter: **15 meters**
 - Bedrock socket depth: **20–30 meters**
-- Flared base diameter: **15 meters**
+- Flared base diameter: **12 meters**
 
 The flared base spreads vertical load across a wider bearing surface and prevents concentrated punching forces at the foundation interface.
 
