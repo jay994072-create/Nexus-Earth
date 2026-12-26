@@ -35,7 +35,7 @@ They are:
 
 ## Visual Confirmation
 - Alien sky  
-- Continental terrain  
+- Alien structures
 - Atmospheric systems  
 
 ---

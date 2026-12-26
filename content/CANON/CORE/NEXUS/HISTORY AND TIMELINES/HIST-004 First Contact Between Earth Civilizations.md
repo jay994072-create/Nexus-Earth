@@ -47,7 +47,7 @@ Communication was established within ~47 minutes using mathematical and symbolic
 ## Participating Worlds
 
 - Earth-63083  
-- Earth-61564 
+- Earth-44357
 
 ---
 

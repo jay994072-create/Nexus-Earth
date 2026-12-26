@@ -36,7 +36,7 @@ To address these issues, representatives from the discovered human civilizations
 
 # The Founding Summit
 
-Delegations from the ** Founding Earths** assembled on Caelion in what became known as the **Founding Summit**.
+Delegations from the Founding Earths assembled on Caelion in what became known as the **Founding Summit**.
 
 The summit included:
 

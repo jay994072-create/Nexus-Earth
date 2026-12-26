@@ -21,7 +21,7 @@ created:
 updated:
 ---
 
-# {{Earth Registry Entry Standards}}
+# Earth Registry Entry Standards
 
 ## Overview 
 

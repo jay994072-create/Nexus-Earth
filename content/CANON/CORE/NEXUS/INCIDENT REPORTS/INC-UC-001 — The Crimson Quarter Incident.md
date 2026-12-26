@@ -13,7 +13,7 @@ status: Closed
 
 ## Report Summary
 
-On the evening of 511-06-03-01, Korra "Tomahawk" Brant-Tungilik of Earth-63180 became heavily intoxicated during an outing to the Crimson Quarter entertainment district.
+On the evening of 511-06-03-01, Korra "" Brant-Tungilik of Earth-63180 became heavily intoxicated during an outing to the Crimson Quarter entertainment district.
 
 Subsequent events resulted in minor public disturbances, several interactions with responding officers, a temporary ban from the Crimson Quarter, and one notable incident involving Officer Mako Chen's footwear.
 
@@ -98,7 +98,7 @@ Subject ran approximately twenty-seven meters before colliding with a decorative
 
 Subject apologized to the planter.
 
-### Statement to Officers
+### Statements to Officers
 
 Subject attempted to provide an official statement.
 
@@ -155,7 +155,7 @@ Officer Chen does not know how she got his link information.
 ## Disciplinary Actions
 
 - Monetary fine issued
-- One Interval Crimson Quarter ban imposed
+- One Interval system wide Red Zone ban imposed
 - Formal warning issued
 
 ---

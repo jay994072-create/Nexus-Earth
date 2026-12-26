@@ -1,7 +1,7 @@
 ---
 title: Nexus Earth Compact Holidays
 designation: NEX-HREG-001
-classification: Interdimensional Holiday Registry
+classification: Multiversal Holiday Registry
 status: Active
 ---
 

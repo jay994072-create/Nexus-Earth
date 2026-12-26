@@ -1,14 +1,13 @@
 ---
-document_id: TOC-001
-document_title: Transit Procedures Manual
+manual_id: PROC-TOC-001
+manual_title: Transit Procedures Manual
 abbreviation: NDTS
-classification: Transportation Technology
+classification: Transportation Procedures
 canon_status: LOCKED
 tier: 1
 ---
 
-# PROC-TOC-001
-Transit Procedures Manual 
+# Transit Procedures Manual 
 
 ## Overview
 
@@ -80,6 +79,6 @@ The NDTS enables the Compact to function as a connected civilization despite ope
 
 ---
 
-End of File
+End of File: 
 
 Canon Status: LOCKED

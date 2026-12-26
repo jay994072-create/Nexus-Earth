@@ -2,122 +2,65 @@
 
 The Southern Portal region was under military lockdown by nightfall.
 
-Floodlights cut harsh white lines across the frozen landscape as Southern Water Tribe patrol craft circled the ancient site. 
+Floodlights cut harsh white lines across the frozen landscape as Southern Water Tribe patrol craft circled the ancient site.
 
-Scientists, soldiers, and investigators moved cautiously across the ice, cataloging the aftermath of the spirit eruption.
+Compact scientists, Southern Water Tribe soldiers, and even police investigators moved cautiously across the ice, cataloging the aftermath of the spirit eruption.
 
 Korra South stood near the perimeter barrier, arms folded tightly against the biting wind.
 
-She had been trying to ignore the strange sensation in her body for hours.
+Everyone that had been in the area had been waiting for what seemed like forever to be given permission to leave.
 
-The water in the nearby ice field kept reacting to her.
+Tourists, residents, guides. 
 
-Not dramatically. Just small things.
+A lot of the tourists were from other Earths.
 
-Subtle shifts.
+One was explaining, again, in a very excited manner, the shapes that had came out of the portal.
 
-Ripples that should not have existed in solid ice.
+The man was loudly exclaiming "I shizz you not! It was a dragon! A real honest to Gods feking dragon! It just looked around and then left!"
 
-Across the clearing, Asami Sato adjusted a portable scanner, studying the glowing display.
+Korra snorted.
 
-She hummed thoughtfully.
+Guy wasn't kidding.
 
-“The energy readings are still rising. Whatever that surge was, it’s not dissipating.”
+It had been a dragon.
 
-A few meters away, Una stood motionless, staring into the swirling light of the open portal.
+She sighed and wondered what had gotten into her sister.
 
-She hadn’t spoken much since touching the icy barrier that had been hiding it.
+She also wondered what the Chen brothers were up to.
 
-Asami stiffened.
+She knew Bolin had the Huang sisters at his place in Republic City, along with P'li Grenadier Girty-Li, Ahika Jameson, Tane Morrison, Jack Wild, and that pain in the azz Korra Brant-Tungilik.
 
-"Korra. Something's happening."
+Hopefully between Bolin and Brant-Tungilik the city wasn't falling apart.
 
-The scanner emitted a sharp beep.
+Her personal datapad beeped.
 
-Footsteps approached through the darkness beyond the floodlights.
+It was Bolin.
 
-Korra turned.
+She answered it, only to hear cacophony in the background.
 
-A group of robed figures walked calmly through the military checkpoint as if the soldiers weren’t there at all.
+Bolin was shouting "Korra! There are things flying around outside! Are we under attack!? P and K keep saying they're spirits! They both keep telling me some of them fit descriptions from ancestral myths!"
 
-The guards moved to intercept them.
+She could hear Brant-Tungilik, and P'li in the background talking loudly.
 
-“Stop right there!”
+"Fek," Korra murmured, then told him "Video... and put Grenadier on.
 
-They didn’t stop.
+He did as he was told, and in moments Korra was looking at one very excited MMA fighter.
 
-(One soldier gasped as the rifle in his hands twisted violently out of alignment. Another stumbled as the ice beneath his boots shifted without warning.- needs fixed to match the fact that bending would not come back fully to that extent in hours.)
+"Hey Officer South! This is wild! They're all over the place!" P'li told her. She was breathing heavily in excitement.
 
-The robed figures continued forward.
+"Shizz! Okay, it looks like the description of Spirit Portals was right. Something happened to Una, and she touched the dome. It cracked open completely and a bunch came pouring out," Korra told her.
 
-Unhurried.
+P'li took a deep breath, calming herself.
 
-Untouched.
+"What happens next? You guys have those myths about controlling the four elements... do you think those are part of it?" P'li said in a serious tone.
 
-Korra stepped away from the barrier and into their path.
+"Fek!! They might be. Keep an eye on Mei and her sisters. If this and... well... what the myths called bending is somehow related then they might show signs," Korra told her worriedly.
 
-“Alright,” she said sharply. “Who the hell are you?”
 
-The figure at the front lowered his hood.
 
-An elderly man looked back at her with calm, piercing eyes.
 
-“We have waited centuries for this day,” he said.
 
-Across the clearing, Asami stiffened.
 
-“White Lotus,” she whispered.
 
-The man inclined his head slightly.
 
-“Yes.”
 
-Korra clenched her fists.
-
-“You picked a bad time to start a cult meeting.”
-
-“Not a cult,” the man replied evenly.
-
-“A restoration.”
-
-Behind him, several of the robed agents raised their hands.
-
-The air shifted.
-
-A violent gust slammed into Korra’s side, knocking her off balance. Ice cracked beneath her boots as water surged upward around her legs, swirling as if responding to someone else’s command.
-
-Korra’s eyes widened.
-
-“Wait—”
-
-Another blast of air struck her full force.
-
-She hit the ice hard.
-
-Across the clearing, Asami tried to run toward her but two agents caught her before she could reach the perimeter.
-
-“Let go of me!”
-
-Una remained where she stood.
-
-Frozen.
-
-The Grand Master’s gaze settled on her.
-
-“You opened the gateway,” he said calmly.
-
-“You will open the other one.”
-
-Korra pushed herself up, the water around her legs twisting and churning uncontrollably.
-
-“You’re not taking anyone.”
-
-The old man regarded her with mild disappointment.
-
-“You misunderstand, Officer South.”
-
-He raised his hand.
-
-The snow erupted beneath Korra’s feet.
-
-The world lurched violently as the White Lotus advanced, moving to claim the three women who had unknowingly triggered the rebirth of bending.

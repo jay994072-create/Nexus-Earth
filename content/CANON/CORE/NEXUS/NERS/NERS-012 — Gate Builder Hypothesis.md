@@ -20,7 +20,7 @@ created:
 updated:
 ---
 
-# {{Gate Builder Hypothesis}}
+# Gate Builder Hypothesis
 
 ## Overview 
 

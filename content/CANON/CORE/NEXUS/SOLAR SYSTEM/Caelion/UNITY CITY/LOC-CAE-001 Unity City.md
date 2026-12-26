@@ -270,7 +270,7 @@ Protecting the city is a top priority for the Compact Council.
 
 # Related Locations
 
-[[Caelion]]
+[[NERS-CAE-001 — Caelion]]
 
 ---
 

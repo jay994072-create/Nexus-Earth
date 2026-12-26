@@ -57,9 +57,9 @@ Not curiosity.
 
 Unease.
 
-The air around the portal felt wrong tonight.
+The air around the portal felt wrong this afternoon.
 
-Above the Southern Water Tribe lands horizon, bands of pale green aurora shimmered across the sky—far brighter than usual. 
+Above the Southern Water Tribe lands horizon, bands of pale green aurora shimmered across the sky—much earlier, and far brighter than usual. 
 
 Even the ice fields seemed strangely still, as if the world itself were holding its breath.
 
@@ -99,7 +99,7 @@ Far brighter than before.
 
 Korra frowned. “Did it do that earlier?”
 
-“Not that bright. Compact scientists declared it unusual, but ” Asami said.
+“Not that bright. Compact scientists declared it unusual, but..." Asami said.
 
 Behind them, Una took a slow step forward.
 

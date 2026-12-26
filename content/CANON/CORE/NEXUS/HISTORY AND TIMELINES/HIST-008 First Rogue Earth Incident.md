@@ -200,7 +200,7 @@ Political and Legal Consequences
 
 The incident triggered major developments within the Compact:
 
-• activation of sanctions frameworks (GOV-012)
+• activation of sanctions frameworks ()
 • expansion of prohibited technology classifications
 • increased enforcement authority under controlled conditions
 • formal recognition of Rogue Earth status
