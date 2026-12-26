@@ -1,11 +1,16 @@
 ---
-ners_id: CAE-007
+ners_id: CAE-006
 title: Geology and Tectonic Structure of Caelion
 world_name: Caelion
 parent_system: Aurelios Star System
 classification: Planetary Geology
 canon_status: Proposed
-tags: [nexus-earth, caelion, geology, tectonics, infrastructure]
+tags:
+  - nexus-earth
+  - caelion
+  - geology
+  - tectonics
+  - infrastructure
 ---
 # CAE-007 — Geology and Tectonic Structure of Caelion
 

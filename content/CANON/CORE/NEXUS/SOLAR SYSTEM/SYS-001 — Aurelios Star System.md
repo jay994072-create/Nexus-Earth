@@ -12,17 +12,7 @@ tags:
   - capital
   - discovery
 ---
-
-# SYS-001
 # Aurelios Star System
-
-**Classification:** Foundational Strategic System
-
-**Parent Authority:** Compact Science Directorate
-
-**Canon Status:** CANON — LOCKED
-
----
 
 # Overview
 
@@ -47,7 +37,7 @@ These discoveries established that:
 - Humanity was not the first technological civilization.
 - A vast precursor transit network predated human civilization.
 - Builder engineering exceeded contemporary human understanding.
-- Dimensional travel had once connected an ancient interstellar civilization.
+- Multiversal travel had once connected an ancient civilization.
 
 This discovery marked the beginning of the modern Nexus Era.
 
@@ -69,7 +59,7 @@ F8–G0 Main Sequence Star
 - Multi-billion-year expected main sequence lifetime
 - Exceptionally favorable habitable zone
 
-Its long-term stability makes Aurelios one of the safest known stellar environments for permanent civilization.
+Its extremely long-term stability makes Aurelios one of the safest known stellar environments for permanent civilization.
 
 ---
 
@@ -109,7 +99,7 @@ The planet serves as the Compact's leading center for:
 - Marine conservation
 - Coastal agriculture
 
-Its civilization is deeply connected to the oceans, with major population centers concentrated along coastlines, archipelagos, and island chains.
+Its population of scientists, other personnel, and even a mix of refugees brought from non-member Earths who managed to seek asylum through the Compact's explorers are deeply connected to the oceans, with major population centers concentrated along coastlines, archipelagos, and island chains.
 
 ---
 
@@ -157,9 +147,10 @@ Its cities are renowned for integrating advanced engineering with mountainous te
 
 # Shared Civilization
 
-Although each planet maintains its own regional governments together they form a unified planetary civilization within the Nexus Earth Compact.
+Although each planet maintains its own regional governing bodies together they form Nexus Earth, home of the Nexus Earth Compact.
 
-The three worlds function collectively as the central homeland of the Compact.
+All three governing bodies have their own Councilor, who is responsible for ensuring all three planets are not left unrepresented.
+
 
 ---
 
@@ -205,6 +196,7 @@ Aurelios allows for:
 - Inter-Earth families
 - Shared media and entertainment
 - Coordinated emergency services
+- Refugee base
 
 The security of Aurelios is considered essential to the continued stability of the Nexus Earth Compact.
 
@@ -233,6 +225,6 @@ Together they form one of the most advanced, prosperous, and environmentally sus
 
 ---
 
-**End of Record — SYS-001**
+**End of Record:** SYS-001
 
 **Canon Status:** CANON — LOCKED

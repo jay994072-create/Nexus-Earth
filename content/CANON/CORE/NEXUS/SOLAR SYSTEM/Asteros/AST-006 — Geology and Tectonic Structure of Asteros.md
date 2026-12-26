@@ -12,7 +12,7 @@ tags:
   - tectonics
   - infrastructure
 ---
-# AST-007 — Geology and Tectonic Structure of Asteros
+# Geology and Tectonic Structure of Asteros
 
 On Asteros, the strongest rock can sit directly above the most dangerous foundation site. A fractured mountainside, an old glacial channel and a competent granite bench can occupy the same city block.
 

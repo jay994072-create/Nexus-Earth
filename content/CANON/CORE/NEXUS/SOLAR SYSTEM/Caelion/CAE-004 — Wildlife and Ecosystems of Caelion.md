@@ -1,4 +1,3 @@
-# CAE-005
 # Wildlife and Ecosystems of Caelion
 
 **Classification:** Planetary Biosphere Record
@@ -428,6 +427,6 @@ This philosophy has allowed the planet to remain one of the healthiest inhabited
 
 ---
 
-**End of Record — CAE-005**
+**End of Record — CAE-004**
 
 **Canon Status:** CANON — LOCKED

@@ -241,12 +241,12 @@ Together they create a world whose identity is inseparable from the sea.
 
 # Related Files
 
-- SYS-001 — Aurelios Star System
-- THA-001 — Thalor
-- THA-003 — Oceans of Thalor
-- THA-004 — Major Cities of Thalor
-- THA-005 — Wildlife and Marine Ecosystems
-- THA-006 — Climate and Weather Systems
+- [[SYS-001 — Aurelios Star System]]
+- [[NERS-THA-001 — Thalor]]
+- [[THA-002 — Oceans of Thalor]]
+- [[THA-003 — Major Cities of Thalor]]
+- [[THA-004 — Wildlife and Marine Ecosystems]]
+- [[THA-005 — Climate and Weather Systems]]
 
 ---
 

@@ -1,4 +1,4 @@
-# CAE-006
+# CAE-005
 # Climate and Weather Systems of Caelion
 
 **Classification:** Planetary Climate Record
@@ -353,6 +353,6 @@ Together, these policies ensure that future generations inherit a planet whose e
 
 ---
 
-**End of Record — CAE-006**
+**End of Record — CAE-005**
 
 **Canon Status:** CANON — LOCKED

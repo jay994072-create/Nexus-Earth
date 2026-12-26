@@ -1,4 +1,3 @@
-# THA-006
 # Climate and Weather Systems of Thalor
 
 **Classification:** Planetary Climate Record
@@ -372,15 +371,15 @@ These principles have allowed Thalor to remain one of the healthiest and most en
 
 # Related Files
 
-- SYS-001 — Aurelios Star System
-- THA-001 — Thalor
-- THA-002 — Continents of Thalor
-- THA-003 — Oceans of Thalor
-- THA-004 — Major Cities of Thalor
-- THA-005 — Wildlife and Marine Ecosystems
+- [[SYS-001 — Aurelios Star System]]
+- [[NERS-THA-001 — Thalor]]
+- [[THA-001 — Continents of Thalor]]
+- [[THA-002 — Oceans of Thalor]]
+- [[THA-003 — Major Cities of Thalor]]
+- [[THA-004 — Wildlife and Marine Ecosystems of Thalor]]
 
 ---
 
-**End of Record — THA-006**
+**End of Record — THA-005**
 
 **Canon Status:** CANON — LOCKED

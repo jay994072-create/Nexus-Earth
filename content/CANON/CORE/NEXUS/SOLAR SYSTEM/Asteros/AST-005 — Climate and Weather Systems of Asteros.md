@@ -355,12 +355,12 @@ The result is a world where mountain landscapes, thriving ecosystems, and advanc
 
 # Related Files
 
-- SYS-001 — Aurelios Star System
-- AST-001 — Asteros
-- AST-002 — Continents of Asteros
-- AST-003 — Oceans of Asteros
-- AST-004 — Major Cities of Asteros
-- AST-005 — Wildlife and Ecosystems of Asteros
+- [[SYS-001 — Aurelios Star System]]
+- [[NERS-AST-001 — Asteros]]
+- [[AST-001 — Continents of Asteros]]
+- [[AST-002 — Oceans of Asteros]]
+- [[AST-003 — Major Cities of Asteros]]
+- [[AST-004 — Wildlife and Ecosystems of Asteros]]
 
 ---
 

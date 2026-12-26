@@ -1,6 +1,6 @@
 Nexus Earth Canon Archive
 
-File ID: CAE-002
+File ID: CAE-001
 Classification: Planetary Geography File
 Subject: Continents of Caelion
 Parent World: Caelion
@@ -106,15 +106,3 @@ Related Files
 
 [[CAE-004 — Wildlife and Ecosystems of Caelion]]
 [[Old Unity City]]
-
----
-
-End of File
-
----
-type: Other
-name:
-earth:
-role:
-status:
----

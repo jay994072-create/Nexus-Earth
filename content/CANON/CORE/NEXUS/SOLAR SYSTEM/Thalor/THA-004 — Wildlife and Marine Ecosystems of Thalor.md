@@ -1,4 +1,3 @@
-# THA-005
 # Wildlife and Marine Ecosystems of Thalor
 
 **Classification:** Planetary Biosphere Record
@@ -416,15 +415,15 @@ These principles have enabled Thalor to remain one of the healthiest ocean world
 
 # Related Files
 
-- SYS-001 — Aurelios Star System
-- THA-001 — Thalor
-- THA-002 — Continents of Thalor
-- THA-003 — Oceans of Thalor
-- THA-004 — Major Cities of Thalor
-- THA-006 — Climate and Weather Systems
+- [[SYS-001 — Aurelios Star System]]
+- [[NERS-THA-001 — Thalor]]
+- [[THA-001 — Continents of Thalor]]
+- [[THA-002 — Oceans of Thalor]]
+- [[THA-003 — Major Cities of Thalor]]
+- [[THA-005 — Climate and Weather Systems]]
 
 ---
 
-**End of Record — THA-005**
+**End of Record — THA-004**
 
 **Canon Status:** CANON — LOCKED
